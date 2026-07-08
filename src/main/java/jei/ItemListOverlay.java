@@ -103,7 +103,20 @@ public final class ItemListOverlay {
     }
 
     void drawSearchBox(GuiContainer screen, int xSize) {
-        // Implemented in Task 6.
+        int left = gridLeft(screen, xSize);
+        int nCols = cols(screen, xSize);
+        int wPx = nCols * CELL;
+        int y = screen.height - MARGIN - SEARCH_H;
+        int border = searchFocused ? 0xFFFFFFFF : 0xFF808080;
+        JeiItemRender.fill(left - 1, y - 1, left + wPx + 1, y + SEARCH_H - 1, border);
+        JeiItemRender.fill(left, y, left + wPx, y + SEARCH_H - 2, 0xFF000000);
+        String shown = search;
+        // Blinking caret while focused (500ms period; updateScreen ticks are
+        // unavailable to the overlay, wall clock is fine here).
+        if (searchFocused && (System.currentTimeMillis() / 500) % 2 == 0) shown = shown + "_";
+        if (shown.isEmpty() && !searchFocused) shown = "Search...";
+        McRef.get().fontRenderer.drawStringWithShadow(shown, left + 4, y + 4,
+                search.isEmpty() && !searchFocused ? 0x808080 : 0xFFFFFF);
     }
 
     // ---- hit testing ---------------------------------------------------
@@ -153,6 +166,7 @@ public final class ItemListOverlay {
 
     public boolean mouseClicked(GuiContainer screen, int xSize, int ySize, int mx, int my, int button) {
         if (!visible) return false;
+        if (searchFocused && !inOverlayRegion(screen, xSize, mx, my)) searchFocused = false;
         if (!inOverlayRegion(screen, xSize, mx, my)) return false;
 
         // Page arrows (whole header row halves for easy clicking).
@@ -177,7 +191,12 @@ public final class ItemListOverlay {
     }
 
     boolean clickSearchBox(GuiContainer screen, int xSize, int mx, int my) {
-        return false; // Implemented in Task 6.
+        int left = gridLeft(screen, xSize);
+        int wPx = cols(screen, xSize) * CELL;
+        int y = screen.height - MARGIN - SEARCH_H;
+        boolean hit = mx >= left - 1 && mx < left + wPx + 1 && my >= y - 1 && my < y + SEARCH_H;
+        searchFocused = hit;
+        return hit;
     }
 
     void handleGridClick(ItemStack item, int button) {
@@ -198,6 +217,23 @@ public final class ItemListOverlay {
     }
 
     boolean searchKey(char c, int key) {
-        return false; // Implemented in Task 6.
+        if (key == 1) { // Esc: unfocus but stay on the screen
+            searchFocused = false;
+            return true;
+        }
+        if (key == 14) { // Backspace
+            if (!search.isEmpty()) {
+                search = search.substring(0, search.length() - 1);
+                page = 0;
+            }
+            return true;
+        }
+        if (c >= 32 && c != 127) {
+            search = search + c;
+            page = 0;
+            return true;
+        }
+        // Swallow everything else (movement keys etc.) while typing.
+        return true;
     }
 }
