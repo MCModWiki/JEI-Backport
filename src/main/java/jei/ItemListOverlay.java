@@ -1,0 +1,203 @@
+package jei;
+
+import net.minecraft.src.CraftingInventoryCB;
+import net.minecraft.src.GuiContainer;
+import net.minecraft.src.ItemStack;
+import net.minecraft.src.Slot;
+
+import java.util.List;
+
+/**
+ * The shared JEI overlay: item grid right of the container window, paging
+ * header above it, search box below it (Task 6), bookmark strip on the left
+ * (Task 12). One session-scoped instance; every Jei* container screen
+ * delegates draw/mouse/key events here and passes its protected xSize/ySize
+ * (GuiContainer.a / GuiContainer.h) since those fields are inaccessible from
+ * this package.
+ *
+ * <p>Layout, all in scaled GUI pixels: the container window is centered,
+ * so its right edge is (width + xSize) / 2. Grid cells are 18x18 (16px icon
+ * + 2px gap), matching vanilla slot rhythm.
+ */
+public final class ItemListOverlay {
+
+    public static final ItemListOverlay INSTANCE = new ItemListOverlay();
+
+    private static final int CELL = 18;
+    private static final int MARGIN = 4;
+    private static final int HEADER_H = 16;
+    private static final int SEARCH_H = 16;
+
+    public boolean visible = true;
+    public String search = "";
+    public boolean searchFocused = false;
+    public int page = 0;
+
+    private ItemListOverlay() {}
+
+    // ---- geometry ----------------------------------------------------
+
+    private int gridLeft(GuiContainer screen, int xSize) {
+        return (screen.width + xSize) / 2 + MARGIN;
+    }
+
+    private int gridTop() {
+        return MARGIN + HEADER_H;
+    }
+
+    private int cols(GuiContainer screen, int xSize) {
+        return Math.max(1, (screen.width - MARGIN - gridLeft(screen, xSize)) / CELL);
+    }
+
+    private int rows(GuiContainer screen) {
+        return Math.max(1, (screen.height - gridTop() - SEARCH_H - 2 * MARGIN) / CELL);
+    }
+
+    private int perPage(GuiContainer screen, int xSize) {
+        return cols(screen, xSize) * rows(screen);
+    }
+
+    /** Whole right-hand overlay region; clicks here never reach vanilla. */
+    private boolean inOverlayRegion(GuiContainer screen, int xSize, int mx, int my) {
+        return mx >= (screen.width + xSize) / 2;
+    }
+
+    // ---- draw --------------------------------------------------------
+
+    public void draw(GuiContainer screen, int xSize, int ySize, int mouseX, int mouseY) {
+        if (!visible) return;
+        List<ItemStack> items = ItemRegistry.filtered(search);
+        int per = perPage(screen, xSize);
+        int pages = Math.max(1, (items.size() + per - 1) / per);
+        if (page >= pages) page = pages - 1;
+        if (page < 0) page = 0;
+
+        int left = gridLeft(screen, xSize);
+        int top = gridTop();
+        int nCols = cols(screen, xSize);
+
+        // Header: "< 3/7 >"
+        String label = (page + 1) + "/" + pages;
+        int centerX = left + (nCols * CELL) / 2;
+        net.minecraft.client.Minecraft mc = McRef.get();
+        mc.fontRenderer.drawStringWithShadow("<", left, MARGIN + 4, 0xFFFFFF);
+        mc.fontRenderer.drawStringWithShadow(label,
+                centerX - mc.fontRenderer.getStringWidth(label) / 2, MARGIN + 4, 0xFFFFFF);
+        mc.fontRenderer.drawStringWithShadow(">", left + nCols * CELL - 6, MARGIN + 4, 0xFFFFFF);
+
+        // Grid
+        int start = page * per;
+        for (int i = 0; i < per && start + i < items.size(); i++) {
+            int x = left + (i % nCols) * CELL;
+            int y = top + (i / nCols) * CELL;
+            JeiItemRender.drawItem(items.get(start + i), x + 1, y + 1);
+        }
+
+        drawSearchBox(screen, xSize); // Task 6 fills this in
+
+        // Tooltip last, on top of everything.
+        ItemStack hovered = hoveredItem(screen, xSize, ySize, mouseX, mouseY);
+        if (hovered != null) {
+            JeiItemRender.drawTooltip(ItemRegistry.displayName(hovered), mouseX, mouseY, screen.width);
+        }
+    }
+
+    void drawSearchBox(GuiContainer screen, int xSize) {
+        // Implemented in Task 6.
+    }
+
+    // ---- hit testing ---------------------------------------------------
+
+    /** Grid item under the mouse, else null. */
+    public ItemStack gridItemAt(GuiContainer screen, int xSize, int mx, int my) {
+        if (!visible) return null;
+        int left = gridLeft(screen, xSize);
+        int top = gridTop();
+        int nCols = cols(screen, xSize);
+        int nRows = rows(screen);
+        if (mx < left || my < top) return null;
+        int col = (mx - left) / CELL;
+        int row = (my - top) / CELL;
+        if (col >= nCols || row >= nRows) return null;
+        List<ItemStack> items = ItemRegistry.filtered(search);
+        int idx = page * perPage(screen, xSize) + row * nCols + col;
+        return idx < items.size() ? items.get(idx) : null;
+    }
+
+    /** Container-slot stack under the mouse (window-relative slot coords). */
+    public ItemStack slotItemAt(GuiContainer screen, int xSize, int ySize, int mx, int my) {
+        CraftingInventoryCB container = screen.i;
+        if (container == null) return null;
+        int guiLeft = (screen.width - xSize) / 2;
+        int guiTop = (screen.height - ySize) / 2;
+        List<?> slots = container.e;
+        for (int s = 0; s < slots.size(); s++) {
+            Slot slot = (Slot) slots.get(s);
+            int x = guiLeft + slot.b;
+            int y = guiTop + slot.c;
+            if (mx >= x && mx < x + 16 && my >= y && my < y + 16) {
+                return slot.b(); // stack in slot, may be null
+            }
+        }
+        return null;
+    }
+
+    public ItemStack hoveredItem(GuiContainer screen, int xSize, int ySize, int mx, int my) {
+        ItemStack fromGrid = gridItemAt(screen, xSize, mx, my);
+        if (fromGrid != null) return fromGrid;
+        // Bookmark strip lookup added in Task 12.
+        return slotItemAt(screen, xSize, ySize, mx, my);
+    }
+
+    // ---- input -------------------------------------------------------
+
+    public boolean mouseClicked(GuiContainer screen, int xSize, int ySize, int mx, int my, int button) {
+        if (!visible) return false;
+        if (!inOverlayRegion(screen, xSize, mx, my)) return false;
+
+        // Page arrows (whole header row halves for easy clicking).
+        int left = gridLeft(screen, xSize);
+        int nCols = cols(screen, xSize);
+        if (my >= MARGIN && my < MARGIN + HEADER_H - 2) {
+            if (mx < left + (nCols * CELL) / 2) page--; else page++;
+            return true;
+        }
+
+        if (clickSearchBox(screen, xSize, mx, my)) return true; // Task 6
+
+        ItemStack item = gridItemAt(screen, xSize, mx, my);
+        if (item != null) {
+            handleGridClick(item, button); // Tasks 10 (recipes) + 11 (cheat)
+            return true;
+        }
+        // Consume every click over the overlay region: letting it fall
+        // through would hit vanilla's "click outside the window" path, which
+        // drops the held item.
+        return true;
+    }
+
+    boolean clickSearchBox(GuiContainer screen, int xSize, int mx, int my) {
+        return false; // Implemented in Task 6.
+    }
+
+    void handleGridClick(ItemStack item, int button) {
+        // Implemented in Tasks 10/11.
+    }
+
+    public boolean keyTyped(GuiContainer screen, int xSize, int ySize, char c, int key) {
+        if (searchFocused) {
+            return searchKey(c, key); // Task 6
+        }
+        JeiConfig cfg = JeiConfig.get();
+        if (key == cfg.keyToggleOverlay) {
+            visible = !visible;
+            return true;
+        }
+        // R/U/A handled in Tasks 10/12.
+        return false;
+    }
+
+    boolean searchKey(char c, int key) {
+        return false; // Implemented in Task 6.
+    }
+}
