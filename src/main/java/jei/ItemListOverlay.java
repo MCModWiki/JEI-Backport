@@ -72,6 +72,12 @@ public final class ItemListOverlay {
 
     public void draw(GuiContainer screen, int xSize, int ySize, int mouseX, int mouseY) {
         if (!visible) return;
+        // Vanilla GuiContainer.drawScreen exits with standard item lighting
+        // still enabled; under lighting the per-pass glColor of
+        // drawStringWithShadow is ignored, so the header text and its shadow
+        // render the same color. Drop to flat state before any overlay text.
+        org.lwjgl.opengl.GL11.glDisable(org.lwjgl.opengl.GL11.GL_LIGHTING);
+        org.lwjgl.opengl.GL11.glColor4f(1F, 1F, 1F, 1F);
         List<ItemStack> items = ItemRegistry.filtered(search);
         int per = perPage(screen, xSize);
         int pages = Math.max(1, (items.size() + per - 1) / per);
