@@ -110,8 +110,13 @@ public final class ItemListOverlay {
         drawSearchBox(screen, xSize);
         drawConfigButton(screen, xSize);
 
-        // Tooltip last, on top of everything.
-        ItemStack hovered = hoveredItem(screen, xSize, ySize, mouseX, mouseY);
+        // Tooltip last, on top of everything. Only for the overlay's own
+        // items (grid + bookmark strip): vanilla GuiContainer already draws
+        // a tooltip for hovered container slots, and hoveredItem() includes
+        // those (it must, for R/U key resolution) — using it here doubled
+        // the tooltip over inventory slots.
+        ItemStack hovered = gridItemAt(screen, xSize, mouseX, mouseY);
+        if (hovered == null) hovered = bookmarkItemAt(screen, xSize, mouseX, mouseY);
         if (hovered != null) {
             JeiItemRender.drawTooltip(ItemRegistry.displayName(hovered), mouseX, mouseY, screen.width);
         } else if (overConfigButton(screen, xSize, mouseX, mouseY)) {
