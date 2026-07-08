@@ -113,7 +113,7 @@ public final class ItemListOverlay {
     private void drawBookmarks(GuiContainer screen, int xSize) {
         int nCols = bookmarkCols(screen, xSize);
         if (nCols == 0) return;
-        java.util.List<ItemStack> marks = Bookmarks.stacks();
+        List<ItemStack> marks = Bookmarks.stacks();
         for (int i = 0; i < marks.size(); i++) {
             int x = MARGIN + (i % nCols) * CELL;
             int y = MARGIN + (i / nCols) * CELL;
@@ -154,7 +154,7 @@ public final class ItemListOverlay {
         if (col >= nCols || row >= nRows) return null;
         List<ItemStack> items = ItemRegistry.filtered(search);
         int idx = page * perPage(screen, xSize) + row * nCols + col;
-        return idx < items.size() ? items.get(idx) : null;
+        return idx >= 0 && idx < items.size() ? items.get(idx) : null;
     }
 
     /** Container-slot stack under the mouse (window-relative slot coords). */
@@ -183,7 +183,7 @@ public final class ItemListOverlay {
         int col = (mx - MARGIN) / CELL;
         int row = (my - MARGIN) / CELL;
         if (col >= nCols) return null;
-        java.util.List<ItemStack> marks = Bookmarks.stacks();
+        List<ItemStack> marks = Bookmarks.stacks();
         int idx = row * nCols + col;
         return idx < marks.size() ? marks.get(idx) : null;
     }
@@ -218,6 +218,7 @@ public final class ItemListOverlay {
         int nCols = cols(screen, xSize);
         if (my >= MARGIN && my < MARGIN + HEADER_H - 2) {
             if (mx < left + (nCols * CELL) / 2) page--; else page++;
+            if (page < 0) page = 0;
             return true;
         }
 
@@ -268,7 +269,7 @@ public final class ItemListOverlay {
 
     private void showRecipes(ItemStack item, boolean uses) {
         Minecraft mc = McRef.get();
-        java.util.List<JeiRecipe> found = uses
+        List<JeiRecipe> found = uses
                 ? RecipeRegistry.usesOf(item.itemID)
                 : RecipeRegistry.recipesFor(item.itemID);
         if (found.isEmpty()) {
@@ -276,7 +277,7 @@ public final class ItemListOverlay {
                     + " for " + ItemRegistry.displayName(item));
             return;
         }
-        JeiRecipeGui.open((net.minecraft.src.GuiScreen) mc.currentScreen, found,
+        JeiRecipeGui.open(mc.currentScreen, found,
                 (uses ? "Uses: " : "Recipes: ") + ItemRegistry.displayName(item));
     }
 

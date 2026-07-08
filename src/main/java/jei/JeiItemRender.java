@@ -47,6 +47,7 @@ public final class JeiItemRender {
         int x = mouseX + 8;
         int y = mouseY - 8;
         if (x + w + 4 > screenWidth) x = screenWidth - w - 4;
+        if (y < 3) y = mouseY + 12;
         GL11.glDisable(GL11.GL_LIGHTING);
         GL11.glDisable(GL11.GL_DEPTH_TEST);
         fill(x - 3, y - 3, x + w + 3, y + 9, 0xC0000000);

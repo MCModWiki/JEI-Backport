@@ -127,6 +127,11 @@ public class JeiRecipeGui extends GuiScreen {
         List<JeiRecipe> next = uses
                 ? RecipeRegistry.usesOf(target.itemID)
                 : RecipeRegistry.recipesFor(target.itemID);
+        if (next.isEmpty()) {
+            McRef.get().ingameGUI.addChatMessage("[JEI] No " + (uses ? "uses" : "recipes")
+                    + " for " + ItemRegistry.displayName(target));
+            return;
+        }
         String what = (uses ? "Uses: " : "Recipes: ") + ItemRegistry.displayName(target);
         open(parent, next, what); // same parent: Esc still returns to the container
     }
