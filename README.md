@@ -30,7 +30,9 @@ the right; bookmarks on the left.
   panel, clicking ingredients chains further; Esc returns to the container.
 - **A**: bookmark/unbookmark the hovered item (persisted).
 - **O**: hide/show the overlay.
-- Cheat mode (`config/jei-b101.properties`, `cheatMode=true`): left-click a
+- Cheat mode: click the wrench button right of the search box to toggle
+  (icon turns red while enabled, JEI-style; persisted to
+  `config/jei-b101.properties` as `cheatMode`). While enabled, left-click a
   grid item to receive 1 (shift: a full stack). Singleplayer only.
 
 Keybinds are LWJGL keycodes in `config/jei-b101.properties`.

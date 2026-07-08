@@ -107,12 +107,16 @@ public final class ItemListOverlay {
 
         drawBookmarks(screen, xSize);
 
-        drawSearchBox(screen, xSize); // Task 6 fills this in
+        drawSearchBox(screen, xSize);
+        drawConfigButton(screen, xSize);
 
         // Tooltip last, on top of everything.
         ItemStack hovered = hoveredItem(screen, xSize, ySize, mouseX, mouseY);
         if (hovered != null) {
             JeiItemRender.drawTooltip(ItemRegistry.displayName(hovered), mouseX, mouseY, screen.width);
+        } else if (overConfigButton(screen, xSize, mouseX, mouseY)) {
+            JeiItemRender.drawTooltip("Cheat mode: " + (JeiConfig.get().cheatMode ? "ON" : "OFF")
+                    + " (click to toggle)", mouseX, mouseY, screen.width);
         }
     }
 
@@ -128,10 +132,42 @@ public final class ItemListOverlay {
         }
     }
 
+    /** Search-box width in pixels; leaves room for the config button at the right. */
+    private int searchBoxWidth(GuiContainer screen, int xSize) {
+        return cols(screen, xSize) * CELL - 20;
+    }
+
+    private int configBtnX(GuiContainer screen, int xSize) {
+        return gridLeft(screen, xSize) + cols(screen, xSize) * CELL - 16;
+    }
+
+    private int configBtnY(GuiContainer screen) {
+        return screen.height - MARGIN - SEARCH_H - 1;
+    }
+
+    private boolean overConfigButton(GuiContainer screen, int xSize, int mx, int my) {
+        int x = configBtnX(screen, xSize);
+        int y = configBtnY(screen);
+        return mx >= x - 1 && mx < x + 17 && my >= y - 1 && my < y + 17;
+    }
+
+    /**
+     * JEI 26.2's config button, ported: wrench icon on a slot-style button,
+     * red wrench variant while cheat mode is on. Clicking toggles cheat mode.
+     */
+    private void drawConfigButton(GuiContainer screen, int xSize) {
+        int x = configBtnX(screen, xSize);
+        int y = configBtnY(screen);
+        JeiItemRender.fill(x - 1, y - 1, x + 17, y + 17, 0xFF373737);
+        JeiItemRender.fill(x, y, x + 16, y + 16, 0xFF8B8B8B);
+        JeiItemRender.drawTexture(JeiConfig.get().cheatMode
+                ? "/gui/jei_config_button_cheat.png"
+                : "/gui/jei_config_button.png", x, y, 16, 16);
+    }
+
     void drawSearchBox(GuiContainer screen, int xSize) {
         int left = gridLeft(screen, xSize);
-        int nCols = cols(screen, xSize);
-        int wPx = nCols * CELL;
+        int wPx = searchBoxWidth(screen, xSize);
         int y = screen.height - MARGIN - SEARCH_H;
         int border = searchFocused ? 0xFFFFFFFF : 0xFF808080;
         JeiItemRender.fill(left - 1, y - 1, left + wPx + 1, y + SEARCH_H - 1, border);
@@ -228,7 +264,16 @@ public final class ItemListOverlay {
             return true;
         }
 
-        if (clickSearchBox(screen, xSize, mx, my)) return true; // Task 6
+        if (overConfigButton(screen, xSize, mx, my)) {
+            JeiConfig cfg = JeiConfig.get();
+            cfg.toggleCheatMode();
+            McRef.get().ingameGUI.addChatMessage("[JEI] cheat mode "
+                    + (cfg.cheatMode ? "enabled" : "disabled"));
+            searchFocused = false;
+            return true;
+        }
+
+        if (clickSearchBox(screen, xSize, mx, my)) return true;
 
         ItemStack item = gridItemAt(screen, xSize, mx, my);
         if (item != null) {
@@ -243,7 +288,7 @@ public final class ItemListOverlay {
 
     boolean clickSearchBox(GuiContainer screen, int xSize, int mx, int my) {
         int left = gridLeft(screen, xSize);
-        int wPx = cols(screen, xSize) * CELL;
+        int wPx = searchBoxWidth(screen, xSize);
         int y = screen.height - MARGIN - SEARCH_H;
         boolean hit = mx >= left - 1 && mx < left + wPx + 1 && my >= y - 1 && my < y + SEARCH_H;
         searchFocused = hit;

@@ -39,6 +39,27 @@ public final class JeiItemRender {
         }
     }
 
+    /**
+     * Full-texture quad from a classpath PNG (RenderEngine.getTexture loads
+     * and caches it from the jar, e.g. "/gui/jei_config_button.png").
+     */
+    public static void drawTexture(String texturePath, int x, int y, int w, int h) {
+        Minecraft mc = McRef.get();
+        GL11.glDisable(GL11.GL_LIGHTING);
+        GL11.glEnable(GL11.GL_TEXTURE_2D);
+        GL11.glEnable(GL11.GL_BLEND);
+        GL11.glBlendFunc(GL11.GL_SRC_ALPHA, GL11.GL_ONE_MINUS_SRC_ALPHA);
+        GL11.glColor4f(1F, 1F, 1F, 1F);
+        GL11.glBindTexture(GL11.GL_TEXTURE_2D, mc.renderEngine.getTexture(texturePath));
+        GL11.glBegin(GL11.GL_QUADS);
+        GL11.glTexCoord2f(0F, 1F); GL11.glVertex2f(x, y + h);
+        GL11.glTexCoord2f(1F, 1F); GL11.glVertex2f(x + w, y + h);
+        GL11.glTexCoord2f(1F, 0F); GL11.glVertex2f(x + w, y);
+        GL11.glTexCoord2f(0F, 0F); GL11.glVertex2f(x, y);
+        GL11.glEnd();
+        GL11.glDisable(GL11.GL_BLEND);
+    }
+
     /** One-line tooltip near the cursor, clamped to the screen width. */
     public static void drawTooltip(String text, int mouseX, int mouseY, int screenWidth) {
         if (text == null || text.isEmpty()) return;

@@ -23,7 +23,8 @@ public final class JeiConfig {
     public final int keyUses;
     public final int keyBookmark;
     public final int keyToggleOverlay;
-    public final boolean cheatMode;
+    /** Mutable: the overlay's config button toggles it at runtime (persisted). */
+    public boolean cheatMode;
 
     private JeiConfig(int recipes, int uses, int bookmark, int toggle, boolean cheat) {
         this.keyRecipes = recipes;
@@ -36,6 +37,27 @@ public final class JeiConfig {
     public static synchronized JeiConfig get() {
         if (instance == null) instance = load();
         return instance;
+    }
+
+    /** Flips cheat mode and persists the whole config file. */
+    public synchronized void toggleCheatMode() {
+        cheatMode = !cheatMode;
+        save();
+    }
+
+    private void save() {
+        Properties props = new Properties();
+        props.setProperty("key.recipes", String.valueOf(keyRecipes));
+        props.setProperty("key.uses", String.valueOf(keyUses));
+        props.setProperty("key.bookmark", String.valueOf(keyBookmark));
+        props.setProperty("key.toggleOverlay", String.valueOf(keyToggleOverlay));
+        props.setProperty("cheatMode", String.valueOf(cheatMode));
+        File file = new File(configDir(), FILE_NAME);
+        try (FileOutputStream out = new FileOutputStream(file)) {
+            props.store(out, "JEI b1.0_01 - key.* values are LWJGL keycodes (R=19 U=22 A=30 O=24)");
+        } catch (IOException e) {
+            JeiLog.err("config save", e);
+        }
     }
 
     public static File configDir() {
