@@ -1,3 +1,6 @@
 JustEnoughItems-26.2/
-build/
+/build/
+buildSrc/build/
 .gradle/
+.idea/
+.superpowers/

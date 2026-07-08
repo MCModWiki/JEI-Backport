@@ -1,0 +1,1630 @@
+PK: . net/minecraft/src
+PK: net net
+PK: net/minecraft net/minecraft
+PK: net/minecraft/client net/minecraft/client
+CL: a net/minecraft/src/Packet7
+CL: aa net/minecraft/src/NoiseGeneratorPerlin
+CL: ac net/minecraft/src/CompressedStreamTools
+CL: ad net/minecraft/src/ItemPickaxe
+CL: ae net/minecraft/src/TextureFX
+CL: af net/minecraft/src/TextureCompassFX
+CL: ag net/minecraft/src/RenderItem
+CL: ah net/minecraft/src/ItemBucket
+CL: ai net/minecraft/src/CanvasIsomPreview
+CL: aj net/minecraft/src/IChunkLoader
+CL: al net/minecraft/src/EntityAnimals
+CL: am net/minecraft/src/SoundPoolEntry
+CL: ao net/minecraft/src/CraftingInventoryFurnaceCB
+CL: ap net/minecraft/src/EntityGhast
+CL: aq net/minecraft/src/BlockRedstoneOre
+CL: ar net/minecraft/src/Vec3D
+CL: as net/minecraft/src/BlockPressurePlate
+CL: at net/minecraft/src/Render
+CL: au net/minecraft/src/EntityCow
+CL: aw net/minecraft/src/ItemSoup
+CL: ax net/minecraft/src/PanelCrashReport
+CL: ay net/minecraft/src/NoiseGenerator2
+CL: az net/minecraft/src/CraftingInventoryChestCB
+CL: b net/minecraft/src/PathPoint
+CL: ba net/minecraft/src/GuiUnused
+CL: bb net/minecraft/src/EntityFireball
+CL: bc net/minecraft/src/TextureLavaFX
+CL: bd net/minecraft/src/GuiGameOver
+CL: be net/minecraft/src/ItemBlock
+CL: bf net/minecraft/src/IChunkProvider
+CL: bg net/minecraft/src/EntitySpider
+CL: bh net/minecraft/src/GuiOptions
+CL: bi net/minecraft/src/SpawnerAnimals
+CL: bj net/minecraft/src/EntityBubbleFX
+CL: bk net/minecraft/src/StepSound
+CL: bl net/minecraft/src/ItemFishingRod
+CL: bm net/minecraft/src/RenderBlocks
+CL: bn net/minecraft/src/TileEntityMobSpawner
+CL: bo net/minecraft/src/OpenGlCapsChecker
+CL: bp net/minecraft/src/ThreadDownloadResources
+CL: bq net/minecraft/src/BlockRedstoneTorch
+CL: br net/minecraft/src/GuiScreen
+CL: bs net/minecraft/src/EntityPlayerSP
+CL: bt net/minecraft/src/BlockMobSpawner
+CL: bv net/minecraft/src/PathEntity
+CL: bw net/minecraft/src/RenderSnowball
+CL: bz net/minecraft/src/WorldRenderer
+CL: c net/minecraft/src/BlockChest
+CL: ca net/minecraft/src/EntitySheep
+CL: cc net/minecraft/src/EffectRenderer
+CL: cd net/minecraft/src/BlockLadder
+CL: ce net/minecraft/src/ItemTool
+CL: cf net/minecraft/src/ClippingHelper
+CL: cg net/minecraft/src/CraftingRecipe
+CL: ch net/minecraft/src/RenderPlayer
+CL: ci net/minecraft/src/CraftingInventoryCB
+CL: cj net/minecraft/src/RenderPainting
+CL: cl net/minecraft/src/EnumSkyBlock
+CL: cm net/minecraft/src/ICrafting
+CL: cn net/minecraft/src/Packet51MapChunk
+CL: co net/minecraft/src/ModelPig
+CL: cp net/minecraft/src/ModelZombie
+CL: cq net/minecraft/src/ThreadDownloadImageData
+CL: cr net/minecraft/src/EntityPickupFX
+CL: ct net/minecraft/src/AxisAlignedBB
+CL: cu net/minecraft/src/WorldGenDungeons
+CL: cw net/minecraft/src/Packet13PlayerLookMove
+CL: cx net/minecraft/src/ChunkCache
+CL: cy net/minecraft/src/GuiConnectFailed
+CL: cz net/minecraft/src/ChunkProviderIso
+CL: d net/minecraft/src/TexturePackBase
+CL: dc net/minecraft/src/BlockPumpkin
+CL: dd net/minecraft/src/World
+CL: de net/minecraft/src/IMobs
+CL: df net/minecraft/src/RenderBoat
+CL: dg net/minecraft/src/EntityLavaFX
+CL: dh net/minecraft/src/ModelBiped
+CL: di net/minecraft/src/BlockWorkbench
+CL: dj net/minecraft/src/BlockGlass
+CL: dk net/minecraft/src/WorldGenMinable
+CL: dl net/minecraft/src/BlockJukeBox
+CL: dn net/minecraft/src/EntitySkeleton
+CL: do net/minecraft/src/GuiMainMenu
+CL: dp net/minecraft/src/GuiTexturePacks
+CL: dr net/minecraft/src/MapGenBase
+CL: ds net/minecraft/src/Pathfinder
+CL: du net/minecraft/src/CanvasMajongLogo
+CL: dv net/minecraft/src/EntityBoat
+CL: dw net/minecraft/src/EntityCreeper
+CL: dx net/minecraft/src/GuiChat
+CL: dy net/minecraft/src/GLAllocation
+CL: e net/minecraft/src/BlockOreBlock
+CL: ea net/minecraft/src/GuiDownloadTerrain
+CL: eb net/minecraft/src/Packet28
+CL: ec net/minecraft/src/BlockSand
+CL: ed net/minecraft/src/Item
+CL: ef net/minecraft/src/Slot
+CL: eg net/minecraft/src/Session
+CL: eh net/minecraft/src/EntityPlayer
+CL: ei net/minecraft/src/RenderLiving
+CL: ej net/minecraft/src/Packet15Place
+CL: ek net/minecraft/src/EntityExplodeFX
+CL: el net/minecraft/src/EntityMobs
+CL: em net/minecraft/src/RecipesTools
+CL: en net/minecraft/src/BlockBookshelf
+CL: eo net/minecraft/src/WorldChunkManagerHell
+CL: ep net/minecraft/src/BlockSapling
+CL: eq net/minecraft/src/Packet4UpdateTime
+CL: er net/minecraft/src/ModelCow
+CL: es net/minecraft/src/ScreenShotHelper
+CL: et net/minecraft/src/CraftingManager
+CL: eu net/minecraft/src/EntityItem
+CL: ev net/minecraft/src/NBTTagByteArray
+CL: ex net/minecraft/src/GuiChest
+CL: ey net/minecraft/src/Packet103
+CL: ez net/minecraft/src/SoundPool
+CL: f net/minecraft/src/RenderGlobal
+CL: fa net/minecraft/src/TexturePortalFX
+CL: fb net/minecraft/src/EnumOptions
+CL: fc net/minecraft/src/ItemDoor
+CL: fd net/minecraft/src/IInvBasic
+CL: fe net/minecraft/src/ColorizerGrass
+CL: ff net/minecraft/src/PositionTexureVertex
+CL: fg net/minecraft/src/GuiContainer
+CL: fj net/minecraft/src/Packet10Flying
+CL: fk net/minecraft/src/WorldGenBigTree
+CL: fl net/minecraft/src/NBTBase
+CL: fm net/minecraft/src/EntityCreature
+CL: fn net/minecraft/src/TexturePackList
+CL: fo net/minecraft/src/ModelCreeper
+CL: fq net/minecraft/src/MathHelper
+CL: fr net/minecraft/src/CodecMus
+CL: fs net/minecraft/src/RenderChicken
+CL: ft net/minecraft/src/EnumArt
+CL: fv net/minecraft/src/CraftingInventoryWorkbenchCB
+CL: fw net/minecraft/src/Packet100
+CL: fx net/minecraft/src/InventoryPlayer
+CL: fy net/minecraft/src/ItemStack
+CL: fz net/minecraft/src/EntityList
+CL: g net/minecraft/src/RenderCreeper
+CL: ga net/minecraft/src/TileEntitySpecialRenderer
+CL: gb net/minecraft/src/Packet38
+CL: gc net/minecraft/src/ColorizerFoliage
+CL: gd net/minecraft/src/RenderEngine
+CL: ge net/minecraft/src/Packet24MobSpawn
+CL: gi net/minecraft/src/BlockSnow
+CL: gj net/minecraft/src/TileEntityChest
+CL: gk net/minecraft/src/EntityFallingSand
+CL: gl net/minecraft/src/Packet14BlockDig
+CL: gm net/minecraft/src/BlockFence
+CL: gn net/minecraft/src/MCHashTable
+CL: go net/minecraft/src/RecipesCrafting
+CL: gp net/minecraft/src/Packet104
+CL: gq net/minecraft/src/MobSpawnerBase
+CL: gr net/minecraft/src/GuiButton
+CL: gs net/minecraft/src/ThreadSleepForever
+CL: gt net/minecraft/src/MinecraftImpl
+CL: gu net/minecraft/src/Packet
+CL: gv net/minecraft/src/RenderFireball
+CL: gw net/minecraft/src/ModelBase
+CL: gx net/minecraft/src/GameWindowListener
+CL: gz net/minecraft/src/TextureWatchFX
+CL: h net/minecraft/src/NBTTagFloat
+CL: ha net/minecraft/src/GameSettings
+CL: hb net/minecraft/src/ChunkProviderLoadOrGenerate
+CL: hd net/minecraft/src/ItemHoe
+CL: hf net/minecraft/src/BlockDoor
+CL: hg net/minecraft/src/Path
+CL: hh net/minecraft/src/NBTTagEnd
+CL: hi net/minecraft/src/EnumCreatureType
+CL: hj net/minecraft/src/TileEntityRenderer
+CL: hk net/minecraft/src/Chunk
+CL: hl net/minecraft/src/Material
+CL: hm net/minecraft/src/ModelGhast
+CL: hn net/minecraft/src/GuiMultiplayer
+CL: ho net/minecraft/src/MovementInputFromOptions
+CL: hp net/minecraft/src/EntityLiving
+CL: hr net/minecraft/src/ItemReed
+CL: hs net/minecraft/src/IInventory
+CL: ht net/minecraft/src/EntityFish
+CL: hu net/minecraft/src/BlockLightStone
+CL: hw net/minecraft/src/RenderEntity
+CL: hx net/minecraft/src/RenderArrow
+CL: hz net/minecraft/src/RenderPig
+CL: i net/minecraft/src/MinecraftAppletImpl
+CL: ia net/minecraft/src/NBTTagLong
+CL: ib net/minecraft/src/UnexpectedThrowable
+CL: ic net/minecraft/src/Packet20NamedEntitySpawn
+CL: id net/minecraft/src/RenderSlime
+CL: ie net/minecraft/src/LoadingScreenRenderer
+CL: if net/minecraft/src/WorldClient
+CL: ij net/minecraft/src/InventoryCrafting
+CL: ik net/minecraft/src/WorldGenClay
+CL: io net/minecraft/src/NetClientHandler
+CL: iq net/minecraft/src/Packet21PickupSpawn
+CL: ir net/minecraft/src/ImageBuffer
+CL: it net/minecraft/src/BlockCrops
+CL: iu net/minecraft/src/BlockIce
+CL: iv net/minecraft/src/Packet18ArmAnimation
+CL: iw net/minecraft/src/ModelQuadraped
+CL: ix net/minecraft/src/ModelSlime
+CL: j net/minecraft/src/CanvasMinecraftApplet
+CL: ja net/minecraft/src/MusInputStream
+CL: jc net/minecraft/src/EntityZombieSimple
+CL: jd net/minecraft/src/NBTTagCompound
+CL: je net/minecraft/src/BlockStationary
+CL: jf net/minecraft/src/Tessellator
+CL: jg net/minecraft/src/BlockSlowSand
+CL: jh net/minecraft/src/Packet1Login
+CL: ji net/minecraft/src/PlayerController
+CL: jj net/minecraft/src/RecipesFood
+CL: jk net/minecraft/src/InventoryLargeChest
+CL: jl net/minecraft/src/BlockButton
+CL: jn net/minecraft/src/Packet106
+CL: jo net/minecraft/src/BlockFlowing
+CL: jq net/minecraft/src/GuiCrafting
+CL: jr net/minecraft/src/EntityPortalFX
+CL: js net/minecraft/src/BlockCactus
+CL: ju net/minecraft/src/PlayerControllerSP
+CL: jv net/minecraft/src/GuiDeleteWorld
+CL: jw net/minecraft/src/TileEntity
+CL: jx net/minecraft/src/GuiFurnace
+CL: jz net/minecraft/src/GuiIngameMenu
+CL: ka net/minecraft/src/TexturePackDefault
+CL: kb net/minecraft/src/BlockMinecartTrack
+CL: kc net/minecraft/src/EntitySlimeFX
+CL: ke net/minecraft/src/NetworkManager
+CL: kg net/minecraft/src/WorldGenerator
+CL: kh net/minecraft/src/PlayerControllerTest
+CL: kj net/minecraft/src/IWorldAccess
+CL: kk net/minecraft/src/RenderFish
+CL: kl net/minecraft/src/TileEntitySignRenderer
+CL: km net/minecraft/src/NBTTagInt
+CL: kn net/minecraft/src/RenderGhast
+CL: ko net/minecraft/src/ModelRenderer
+CL: kp net/minecraft/src/SlotArmor
+CL: kq net/minecraft/src/EntityRenderer
+CL: kr net/minecraft/src/Timer
+CL: kt net/minecraft/src/KeyBinding
+CL: kv net/minecraft/src/ItemSword
+CL: kw net/minecraft/src/GuiConflictWarning
+CL: kx net/minecraft/src/EntityDiggingFX
+CL: ky net/minecraft/src/ChunkProviderHell
+CL: kz net/minecraft/src/InventoryBasic
+CL: l net/minecraft/src/StringTranslate
+CL: la net/minecraft/src/NBTTagByte
+CL: lb net/minecraft/src/ScaledResolution
+CL: lc net/minecraft/src/GuiYesNo
+CL: ld net/minecraft/src/Packet102
+CL: le net/minecraft/src/EntityFlameFX
+CL: lf net/minecraft/src/EntityPainting
+CL: lg net/minecraft/src/NextTickListEntry
+CL: lh net/minecraft/src/Explosion
+CL: li net/minecraft/src/EntityTNTPrimed
+CL: lk net/minecraft/src/ItemRenderer
+CL: lm net/minecraft/src/IsoImageBuffer
+CL: ln net/minecraft/src/SignModel
+CL: lo net/minecraft/src/Packet34EntityTeleport
+CL: lp net/minecraft/src/BlockReed
+CL: ls net/minecraft/src/Packet60
+CL: lt net/minecraft/src/BlockFluids
+CL: lu net/minecraft/src/GuiSelectWorld
+CL: lv net/minecraft/src/ImageBufferDownload
+CL: lw net/minecraft/src/EnumMobType
+CL: lx net/minecraft/src/BlockContainer
+CL: ma net/minecraft/src/ItemSaddle
+CL: mc net/minecraft/src/ModelSpider
+CL: md net/minecraft/src/TextureFlamesFX
+CL: me net/minecraft/src/Packet50PreChunk
+CL: mh net/minecraft/src/LogoEffectRandomizer
+CL: mi net/minecraft/src/FontRenderer
+CL: mj net/minecraft/src/TileEntityFurnace
+CL: mk net/minecraft/src/EntityArrow
+CL: ml net/minecraft/src/BlockRedstoneWire
+CL: mm net/minecraft/src/Entity
+CL: mo net/minecraft/src/NBTTagList
+CL: mq net/minecraft/src/Frustrum
+CL: mr net/minecraft/src/BlockStairs
+CL: ms net/minecraft/src/MetadataChunkBlock
+CL: mu net/minecraft/src/ChatLine
+CL: mv net/minecraft/src/EntitySplashFX
+CL: mw net/minecraft/src/ItemAxe
+CL: mx net/minecraft/src/NBTTagDouble
+CL: my net/minecraft/src/RenderMinecart
+CL: mz net/minecraft/src/BlockFurnace
+CL: n net/minecraft/src/RenderHelper
+CL: na net/minecraft/src/ModelChicken
+CL: nc net/minecraft/src/RenderList
+CL: nd net/minecraft/src/RenderManager
+CL: ne net/minecraft/src/NetHandler
+CL: net/minecraft/client/Minecraft net/minecraft/client/Minecraft
+CL: nf net/minecraft/src/EntityClientPlayerMP
+CL: ng net/minecraft/src/ThreadDownloadImage
+CL: nh net/minecraft/src/BlockMushroom
+CL: ni net/minecraft/src/WorldBlockPositionType
+CL: nj net/minecraft/src/ChunkLoader
+CL: nk net/minecraft/src/RecipesIngots
+CL: nl net/minecraft/src/ItemRecord
+CL: no net/minecraft/src/WorldIso
+CL: np net/minecraft/src/Gui
+CL: nq net/minecraft/src/TexturedQuad
+CL: ns net/minecraft/src/GuiInventory
+CL: nt net/minecraft/src/NoiseGeneratorOctaves
+CL: nu net/minecraft/src/NoiseGeneratorOctaves2
+CL: nv net/minecraft/src/Packet30Entity
+CL: nw net/minecraft/src/Packet130
+CL: nx net/minecraft/src/BlockSign
+CL: ny net/minecraft/src/NBTTagShort
+CL: nz net/minecraft/src/TerrainTextureManager
+CL: o net/minecraft/src/RenderBiped
+CL: oa net/minecraft/src/GuiIngame
+CL: ob net/minecraft/src/GuiControls
+CL: oc net/minecraft/src/MovementInput
+CL: od net/minecraft/src/Teleporter
+CL: oe net/minecraft/src/MinecraftException
+CL: of net/minecraft/src/Block
+CL: og net/minecraft/src/ChunkProviderClient
+CL: oh net/minecraft/src/EntitySlime
+CL: oi net/minecraft/src/EntityZombie
+CL: oj net/minecraft/src/RenderCow
+CL: ol net/minecraft/src/ItemBoat
+CL: om net/minecraft/src/MovingObjectPosition
+CL: oo net/minecraft/src/Packet12PlayerLook
+CL: op net/minecraft/src/BlockSoil
+CL: oq net/minecraft/src/BlockTorch
+CL: or net/minecraft/src/MinecartTrackLogic
+CL: os net/minecraft/src/TexturePackCustom
+CL: ov net/minecraft/src/GuiConnecting
+CL: ow net/minecraft/src/GuiSlider
+CL: ox net/minecraft/src/MouseHelper
+CL: oy net/minecraft/src/ItemArmor
+CL: oz net/minecraft/src/BlockFlower
+CL: p net/minecraft/src/ClippingHelperImplementation
+CL: pa net/minecraft/src/ItemSpade
+CL: pb net/minecraft/src/WorldProviderHell
+CL: pc net/minecraft/src/ChunkPosition
+CL: pd net/minecraft/src/EntityPig
+CL: pe net/minecraft/src/NibbleArray
+CL: pf net/minecraft/src/InventoryCraftResult
+CL: pg net/minecraft/src/HashEntry
+CL: ph net/minecraft/src/BlockGrass
+CL: pi net/minecraft/src/EntityFlying
+CL: pj net/minecraft/src/EntityChicken
+CL: pk net/minecraft/src/Packet52MultiBlockChange
+CL: pl net/minecraft/src/CanvasCrashReport
+CL: pn net/minecraft/src/ThreadConnectToServer
+CL: po net/minecraft/src/WorldProvider
+CL: pp net/minecraft/src/RecipesWeapons
+CL: pq net/minecraft/src/NBTTagString
+CL: pr net/minecraft/src/EntityRainFX
+CL: ps net/minecraft/src/BlockSponge
+CL: pv net/minecraft/src/PlayerControllerMP
+CL: pz net/minecraft/src/IBlockAccess
+CL: q net/minecraft/src/RecipesArmor
+CL: qa net/minecraft/src/BlockLever
+CL: qc net/minecraft/src/RedstoneUpdateInfo
+CL: qd net/minecraft/src/WorldChunkManager
+CL: qe net/minecraft/src/EntityFX
+CL: qg net/minecraft/src/RenderSheep
+CL: qh net/minecraft/src/EntityOtherPlayerMP
+CL: qi net/minecraft/src/EntityPigZombie
+CL: qj net/minecraft/src/IProgressUpdate
+CL: qk net/minecraft/src/GuiEditSign
+CL: ql net/minecraft/src/ItemFlintAndSteel
+CL: qm net/minecraft/src/ChunkProviderGenerate
+CL: qn net/minecraft/src/RenderZombieSimple
+CL: qq net/minecraft/src/TileEntitySign
+CL: qr net/minecraft/src/EntityMinecart
+CL: qt net/minecraft/src/ICamera
+CL: qu net/minecraft/src/SoundManager
+CL: qv net/minecraft/src/BlockFire
+CL: qx net/minecraft/src/BlockStep
+CL: qy net/minecraft/src/ItemFood
+CL: qz net/minecraft/src/SlotCrafting
+CL: r net/minecraft/src/CraftingInventoryPlayerCB
+CL: ra net/minecraft/src/RenderSpider
+CL: s net/minecraft/src/GuiSmallButton
+CL: t net/minecraft/src/BlockSnowBlock
+CL: u net/minecraft/src/Packet11PlayerPosition
+CL: v net/minecraft/src/TileEntityMobSpawnerRenderer
+CL: w net/minecraft/src/BlockTNT
+CL: x net/minecraft/src/StepSoundSand
+CL: y net/minecraft/src/BlockPortal
+CL: z net/minecraft/src/StepSoundStone
+FD: net/minecraft/client/Minecraft/b net/minecraft/client/Minecraft/playerController
+FD: net/minecraft/client/Minecraft/O net/minecraft/client/Minecraft/glCapabilities
+FD: net/minecraft/client/Minecraft/P net/minecraft/client/Minecraft/timer
+FD: net/minecraft/client/Minecraft/e net/minecraft/client/Minecraft/theWorld
+FD: net/minecraft/client/Minecraft/f net/minecraft/client/Minecraft/renderGlobal
+FD: net/minecraft/client/Minecraft/g net/minecraft/client/Minecraft/thePlayer
+FD: net/minecraft/client/Minecraft/h net/minecraft/client/Minecraft/effectRenderer
+FD: net/minecraft/client/Minecraft/i net/minecraft/client/Minecraft/session
+FD: net/minecraft/client/Minecraft/n net/minecraft/client/Minecraft/renderEngine
+FD: net/minecraft/client/Minecraft/o net/minecraft/client/Minecraft/fontRenderer
+FD: net/minecraft/client/Minecraft/p net/minecraft/client/Minecraft/currentScreen
+FD: net/minecraft/client/Minecraft/q net/minecraft/client/Minecraft/loadingScreen
+FD: net/minecraft/client/Minecraft/r net/minecraft/client/Minecraft/entityRenderer
+FD: net/minecraft/client/Minecraft/Q net/minecraft/client/Minecraft/downloadResourcesThread
+FD: net/minecraft/client/Minecraft/u net/minecraft/client/Minecraft/ingameGUI
+FD: net/minecraft/client/Minecraft/w net/minecraft/client/Minecraft/unusedModelBiped
+FD: net/minecraft/client/Minecraft/x net/minecraft/client/Minecraft/objectMouseOver
+FD: net/minecraft/client/Minecraft/y net/minecraft/client/Minecraft/gameSettings
+FD: net/minecraft/client/Minecraft/A net/minecraft/client/Minecraft/sndManager
+FD: net/minecraft/client/Minecraft/B net/minecraft/client/Minecraft/mouseHelper
+FD: net/minecraft/client/Minecraft/C net/minecraft/client/Minecraft/texturePackList
+FD: net/minecraft/client/Minecraft/X net/minecraft/client/Minecraft/textureWaterFX
+FD: net/minecraft/client/Minecraft/Y net/minecraft/client/Minecraft/textureLavaFX
+FD: net/minecraft/client/Minecraft/l net/minecraft/client/Minecraft/field_6317_l
+FD: net/minecraft/client/Minecraft/m net/minecraft/client/Minecraft/isWorldLoaded
+FD: net/minecraft/client/Minecraft/v net/minecraft/client/Minecraft/field_6307_v
+FD: net/minecraft/client/Minecraft/H net/minecraft/client/Minecraft/running
+FD: net/minecraft/client/Minecraft/J net/minecraft/client/Minecraft/isTakingScreenshot
+FD: net/minecraft/client/Minecraft/L net/minecraft/client/Minecraft/field_6289_L
+FD: net/minecraft/client/Minecraft/M net/minecraft/client/Minecraft/isFancyGraphics
+FD: net/minecraft/client/Minecraft/c net/minecraft/client/Minecraft/displayWidth
+FD: net/minecraft/client/Minecraft/d net/minecraft/client/Minecraft/displayHeight
+FD: net/minecraft/client/Minecraft/R net/minecraft/client/Minecraft/ticksRan
+FD: net/minecraft/client/Minecraft/S net/minecraft/client/Minecraft/field_6282_S
+FD: net/minecraft/client/Minecraft/T net/minecraft/client/Minecraft/field_9236_T
+FD: net/minecraft/client/Minecraft/U net/minecraft/client/Minecraft/field_9235_U
+FD: net/minecraft/client/Minecraft/t net/minecraft/client/Minecraft/field_6309_t
+FD: net/minecraft/client/Minecraft/G net/minecraft/client/Minecraft/numRecordedFrameTimes
+FD: net/minecraft/client/Minecraft/W net/minecraft/client/Minecraft/serverPort
+FD: net/minecraft/client/Minecraft/aa net/minecraft/client/Minecraft/field_6302_aa
+FD: net/minecraft/client/Minecraft/ab net/minecraft/client/Minecraft/field_6300_ab
+FD: net/minecraft/client/Minecraft/j net/minecraft/client/Minecraft/minecraftUri
+FD: net/minecraft/client/Minecraft/s net/minecraft/client/Minecraft/field_6310_s
+FD: net/minecraft/client/Minecraft/V net/minecraft/client/Minecraft/serverName
+FD: net/minecraft/client/Minecraft/I net/minecraft/client/Minecraft/debug
+FD: net/minecraft/client/Minecraft/k net/minecraft/client/Minecraft/mcCanvas
+FD: net/minecraft/client/Minecraft/z net/minecraft/client/Minecraft/mcApplet
+FD: net/minecraft/client/Minecraft/D net/minecraft/client/Minecraft/mcDataDir
+FD: net/minecraft/client/Minecraft/Z net/minecraft/client/Minecraft/minecraftDir
+FD: net/minecraft/client/Minecraft/E net/minecraft/client/Minecraft/frameTimes
+FD: net/minecraft/client/Minecraft/F net/minecraft/client/Minecraft/tickTimes
+FD: net/minecraft/client/Minecraft/K net/minecraft/client/Minecraft/prevFrameTime
+FD: net/minecraft/client/Minecraft/N net/minecraft/client/Minecraft/systemTime
+MD: net/minecraft/client/Minecraft/a (Lib;)V net/minecraft/client/Minecraft/displayUnexpectedThrowable (Lnet/minecraft/src/UnexpectedThrowable;)V
+MD: net/minecraft/client/Minecraft/a (Lbr;)V net/minecraft/client/Minecraft/displayGuiScreen (Lnet/minecraft/src/GuiScreen;)V
+MD: net/minecraft/client/Minecraft/a (Ldd;)V net/minecraft/client/Minecraft/func_6261_a (Lnet/minecraft/src/World;)V
+MD: net/minecraft/client/Minecraft/a (Ljava/lang/String;I)V net/minecraft/client/Minecraft/setServer (Ljava/lang/String;I)V
+MD: net/minecraft/client/Minecraft/a ()V net/minecraft/client/Minecraft/startGame ()V
+MD: net/minecraft/client/Minecraft/r ()V net/minecraft/client/Minecraft/loadScreen ()V
+MD: net/minecraft/client/Minecraft/c ()V net/minecraft/client/Minecraft/shutdownMinecraftApplet ()V
+MD: net/minecraft/client/Minecraft/run ()V net/minecraft/client/Minecraft/run ()V
+MD: net/minecraft/client/Minecraft/t ()V net/minecraft/client/Minecraft/screenshotListener ()V
+MD: net/minecraft/client/Minecraft/d ()V net/minecraft/client/Minecraft/shutdown ()V
+MD: net/minecraft/client/Minecraft/e ()V net/minecraft/client/Minecraft/func_6259_e ()V
+MD: net/minecraft/client/Minecraft/f ()V net/minecraft/client/Minecraft/func_6273_f ()V
+MD: net/minecraft/client/Minecraft/g ()V net/minecraft/client/Minecraft/func_6252_g ()V
+MD: net/minecraft/client/Minecraft/h ()V net/minecraft/client/Minecraft/toggleFullscreen ()V
+MD: net/minecraft/client/Minecraft/u ()V net/minecraft/client/Minecraft/clickMiddleMouseButton ()V
+MD: net/minecraft/client/Minecraft/i ()V net/minecraft/client/Minecraft/runTick ()V
+MD: net/minecraft/client/Minecraft/v ()V net/minecraft/client/Minecraft/forceReload ()V
+MD: net/minecraft/client/Minecraft/k ()V net/minecraft/client/Minecraft/usePortal ()V
+MD: net/minecraft/client/Minecraft/p ()V net/minecraft/client/Minecraft/respawn ()V
+MD: net/minecraft/client/Minecraft/a (IIIIII)V net/minecraft/client/Minecraft/func_6274_a (IIIIII)V
+MD: net/minecraft/client/Minecraft/b ()Ljava/io/File; net/minecraft/client/Minecraft/getMinecraftDir ()Ljava/io/File;
+MD: net/minecraft/client/Minecraft/a (Ljava/lang/String;)Ljava/io/File; net/minecraft/client/Minecraft/getAppDir (Ljava/lang/String;)Ljava/io/File;
+MD: net/minecraft/client/Minecraft/s ()Lkd; net/minecraft/client/Minecraft/getOs ()Lkd;
+MD: net/minecraft/client/Minecraft/l ()Lbo; net/minecraft/client/Minecraft/func_6251_l ()Lnet/minecraft/src/OpenGlCapsChecker;
+MD: net/minecraft/client/Minecraft/q ()Lio; net/minecraft/client/Minecraft/func_20001_q ()Lnet/minecraft/src/NetClientHandler;
+MD: net/minecraft/client/Minecraft/c (Ljava/lang/String;)V net/minecraft/client/Minecraft/checkGLError (Ljava/lang/String;)V
+MD: net/minecraft/client/Minecraft/b (Ljava/lang/String;)V net/minecraft/client/Minecraft/func_6247_b (Ljava/lang/String;)V
+MD: net/minecraft/client/Minecraft/d (Ljava/lang/String;)V net/minecraft/client/Minecraft/func_6255_d (Ljava/lang/String;)V
+MD: net/minecraft/client/Minecraft/a (J)V net/minecraft/client/Minecraft/displayDebugInfo (J)V
+MD: net/minecraft/client/Minecraft/a (IZ)V net/minecraft/client/Minecraft/func_6254_a (IZ)V
+MD: net/minecraft/client/Minecraft/a (I)V net/minecraft/client/Minecraft/clickMouse (I)V
+MD: net/minecraft/client/Minecraft/a (II)V net/minecraft/client/Minecraft/resize (II)V
+MD: net/minecraft/client/Minecraft/j ()Z net/minecraft/client/Minecraft/isMultiplayerWorld ()Z
+MD: net/minecraft/client/Minecraft/a (Ldd;Ljava/lang/String;)V net/minecraft/client/Minecraft/func_6263_a (Lnet/minecraft/src/World;Ljava/lang/String;)V
+MD: net/minecraft/client/Minecraft/a (Ldd;Ljava/lang/String;Leh;)V net/minecraft/client/Minecraft/changeWorld (Lnet/minecraft/src/World;Ljava/lang/String;Lnet/minecraft/src/EntityPlayer;)V
+MD: net/minecraft/client/Minecraft/a (Ljava/lang/String;Ljava/io/File;)V net/minecraft/client/Minecraft/installResource (Ljava/lang/String;Ljava/io/File;)V
+MD: net/minecraft/client/Minecraft/m ()Ljava/lang/String; net/minecraft/client/Minecraft/func_6241_m ()Ljava/lang/String;
+MD: net/minecraft/client/Minecraft/n ()Ljava/lang/String; net/minecraft/client/Minecraft/func_6262_n ()Ljava/lang/String;
+MD: net/minecraft/client/Minecraft/o ()Ljava/lang/String; net/minecraft/client/Minecraft/func_6245_o ()Ljava/lang/String;
+MD: net/minecraft/client/Minecraft/a (Ljava/lang/String;Ljava/lang/String;)V net/minecraft/client/Minecraft/func_6269_a (Ljava/lang/String;Ljava/lang/String;)V
+MD: net/minecraft/client/Minecraft/a (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V net/minecraft/client/Minecraft/startMainThread (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+FD: of/d net/minecraft/src/Block/soundPowderFootstep
+FD: of/e net/minecraft/src/Block/soundWoodFootstep
+FD: of/f net/minecraft/src/Block/soundGravelFootstep
+FD: of/g net/minecraft/src/Block/soundGrassFootstep
+FD: of/h net/minecraft/src/Block/soundStoneFootstep
+FD: of/i net/minecraft/src/Block/soundMetalFootstep
+FD: of/j net/minecraft/src/Block/soundGlassFootstep
+FD: of/k net/minecraft/src/Block/soundClothFootstep
+FD: of/l net/minecraft/src/Block/soundSandFootstep
+FD: of/t net/minecraft/src/Block/stone
+FD: of/u net/minecraft/src/Block/grass
+FD: of/v net/minecraft/src/Block/dirt
+FD: of/w net/minecraft/src/Block/cobblestone
+FD: of/x net/minecraft/src/Block/planks
+FD: of/y net/minecraft/src/Block/sapling
+FD: of/z net/minecraft/src/Block/bedrock
+FD: of/A net/minecraft/src/Block/waterStill
+FD: of/B net/minecraft/src/Block/waterMoving
+FD: of/C net/minecraft/src/Block/lavaStill
+FD: of/D net/minecraft/src/Block/lavaMoving
+FD: of/E net/minecraft/src/Block/sand
+FD: of/F net/minecraft/src/Block/gravel
+FD: of/G net/minecraft/src/Block/oreGold
+FD: of/H net/minecraft/src/Block/oreIron
+FD: of/I net/minecraft/src/Block/oreCoal
+FD: of/J net/minecraft/src/Block/wood
+FD: of/K net/minecraft/src/Block/leaves
+FD: of/L net/minecraft/src/Block/sponge
+FD: of/M net/minecraft/src/Block/glass
+FD: of/N net/minecraft/src/Block/field_9267_N
+FD: of/O net/minecraft/src/Block/field_9266_O
+FD: of/P net/minecraft/src/Block/field_9265_P
+FD: of/Q net/minecraft/src/Block/field_9264_Q
+FD: of/R net/minecraft/src/Block/field_9263_R
+FD: of/S net/minecraft/src/Block/field_9262_S
+FD: of/T net/minecraft/src/Block/field_9261_T
+FD: of/U net/minecraft/src/Block/field_9260_U
+FD: of/V net/minecraft/src/Block/field_9259_V
+FD: of/W net/minecraft/src/Block/field_9258_W
+FD: of/X net/minecraft/src/Block/field_9257_X
+FD: of/Y net/minecraft/src/Block/field_9256_Y
+FD: of/Z net/minecraft/src/Block/field_9255_Z
+FD: of/aa net/minecraft/src/Block/field_9269_aa
+FD: of/ab net/minecraft/src/Block/cloth
+FD: of/ac net/minecraft/src/Block/field_9268_ac
+FD: of/ad net/minecraft/src/Block/plantYellow
+FD: of/ae net/minecraft/src/Block/plantRed
+FD: of/af net/minecraft/src/Block/mushroomBrown
+FD: of/ag net/minecraft/src/Block/mushroomRed
+FD: of/ah net/minecraft/src/Block/blockGold
+FD: of/ai net/minecraft/src/Block/blockSteel
+FD: of/aj net/minecraft/src/Block/stairDouble
+FD: of/ak net/minecraft/src/Block/stairSingle
+FD: of/al net/minecraft/src/Block/brick
+FD: of/am net/minecraft/src/Block/tnt
+FD: of/an net/minecraft/src/Block/bookShelf
+FD: of/ao net/minecraft/src/Block/cobblestoneMossy
+FD: of/ap net/minecraft/src/Block/obsidian
+FD: of/aq net/minecraft/src/Block/torchWood
+FD: of/ar net/minecraft/src/Block/fire
+FD: of/as net/minecraft/src/Block/mobSpawner
+FD: of/at net/minecraft/src/Block/stairCompactPlanks
+FD: of/au net/minecraft/src/Block/crate
+FD: of/av net/minecraft/src/Block/redstoneWire
+FD: of/aw net/minecraft/src/Block/oreDiamond
+FD: of/ax net/minecraft/src/Block/blockDiamond
+FD: of/ay net/minecraft/src/Block/workbench
+FD: of/az net/minecraft/src/Block/crops
+FD: of/aA net/minecraft/src/Block/tilledField
+FD: of/aB net/minecraft/src/Block/stoneOvenIdle
+FD: of/aC net/minecraft/src/Block/stoneOvenActive
+FD: of/aD net/minecraft/src/Block/signPost
+FD: of/aE net/minecraft/src/Block/doorWood
+FD: of/aF net/minecraft/src/Block/ladder
+FD: of/aG net/minecraft/src/Block/minecartTrack
+FD: of/aH net/minecraft/src/Block/stairCompactCobblestone
+FD: of/aI net/minecraft/src/Block/signWall
+FD: of/aJ net/minecraft/src/Block/lever
+FD: of/aK net/minecraft/src/Block/pressurePlateStone
+FD: of/aL net/minecraft/src/Block/doorSteel
+FD: of/aM net/minecraft/src/Block/pressurePlatePlanks
+FD: of/aN net/minecraft/src/Block/oreRedstone
+FD: of/aO net/minecraft/src/Block/oreRedstoneGlowing
+FD: of/aP net/minecraft/src/Block/torchRedstoneIdle
+FD: of/aQ net/minecraft/src/Block/torchRedstoneActive
+FD: of/aR net/minecraft/src/Block/button
+FD: of/aS net/minecraft/src/Block/snow
+FD: of/aT net/minecraft/src/Block/blockIce
+FD: of/aU net/minecraft/src/Block/blockSnow
+FD: of/aV net/minecraft/src/Block/cactus
+FD: of/aW net/minecraft/src/Block/blockClay
+FD: of/aX net/minecraft/src/Block/reed
+FD: of/aY net/minecraft/src/Block/jukebox
+FD: of/aZ net/minecraft/src/Block/fence
+FD: of/ba net/minecraft/src/Block/pumpkin
+FD: of/bb net/minecraft/src/Block/bloodStone
+FD: of/bc net/minecraft/src/Block/slowSand
+FD: of/bd net/minecraft/src/Block/lightStone
+FD: of/be net/minecraft/src/Block/portal
+FD: of/bf net/minecraft/src/Block/pumpkinLantern
+FD: of/bq net/minecraft/src/Block/stepSound
+FD: of/bs net/minecraft/src/Block/blockMaterial
+FD: of/m net/minecraft/src/Block/blocksList
+FD: of/n net/minecraft/src/Block/tickOnLoad
+FD: of/o net/minecraft/src/Block/opaqueCubeLookup
+FD: of/p net/minecraft/src/Block/isBlockContainer
+FD: of/r net/minecraft/src/Block/unusedBooleanArray
+FD: of/q net/minecraft/src/Block/lightOpacity
+FD: of/s net/minecraft/src/Block/lightValue
+FD: of/bg net/minecraft/src/Block/blockIndexInTexture
+FD: of/bh net/minecraft/src/Block/blockID
+FD: of/bi net/minecraft/src/Block/blockHardness
+FD: of/bj net/minecraft/src/Block/blockResistance
+FD: of/br net/minecraft/src/Block/field_357_bm
+FD: of/bt net/minecraft/src/Block/slipperiness
+FD: of/bk net/minecraft/src/Block/minX
+FD: of/bl net/minecraft/src/Block/minY
+FD: of/bm net/minecraft/src/Block/minZ
+FD: of/bn net/minecraft/src/Block/maxX
+FD: of/bo net/minecraft/src/Block/maxY
+FD: of/bp net/minecraft/src/Block/maxZ
+FD: of/a net/minecraft/src/Block/field_469_a
+MD: of/a (Lbk;)Lof; net/minecraft/src/Block/setStepSound (Lnet/minecraft/src/StepSound;)Lnet/minecraft/src/Block;
+MD: of/d (I)Lof; net/minecraft/src/Block/setLightOpacity (I)Lnet/minecraft/src/Block;
+MD: of/a (F)Lof; net/minecraft/src/Block/setLightValue (F)Lnet/minecraft/src/Block;
+MD: of/b (F)Lof; net/minecraft/src/Block/setResistance (F)Lnet/minecraft/src/Block;
+MD: of/c (F)Lof; net/minecraft/src/Block/setHardness (F)Lnet/minecraft/src/Block;
+MD: of/j ()Z net/minecraft/src/Block/unusedMethod ()Z
+MD: of/b ()Z net/minecraft/src/Block/renderAsNormalBlock ()Z
+MD: of/a ()Z net/minecraft/src/Block/isOpaqueCube ()Z
+MD: of/h ()Z net/minecraft/src/Block/isCollidable ()Z
+MD: of/e ()Z net/minecraft/src/Block/canProvidePower ()Z
+MD: of/g ()I net/minecraft/src/Block/getRenderType ()I
+MD: of/d ()I net/minecraft/src/Block/tickRate ()I
+MD: of/c ()I net/minecraft/src/Block/getRenderBlockPass ()I
+MD: of/b (Z)V net/minecraft/src/Block/setTickOnLoad (Z)V
+MD: of/a (FFFFFF)V net/minecraft/src/Block/setBlockBounds (FFFFFF)V
+MD: of/d (Lpz;III)F net/minecraft/src/Block/getBlockBrightness (Lnet/minecraft/src/IBlockAccess;III)F
+MD: of/b (Lpz;IIII)Z net/minecraft/src/Block/shouldSideBeRendered (Lnet/minecraft/src/IBlockAccess;IIII)Z
+MD: of/c (Lpz;IIII)Z net/minecraft/src/Block/isPoweringTo (Lnet/minecraft/src/IBlockAccess;IIII)Z
+MD: of/c (Ldd;IIII)Z net/minecraft/src/Block/isIndirectlyPoweringTo (Lnet/minecraft/src/World;IIII)Z
+MD: of/a (Lpz;IIII)I net/minecraft/src/Block/getBlockTexture (Lnet/minecraft/src/IBlockAccess;IIII)I
+MD: of/a (II)I net/minecraft/src/Block/getBlockTextureFromSideAndMetadata (II)I
+MD: of/a (I)I net/minecraft/src/Block/getBlockTextureFromSide (I)I
+MD: of/f (Ldd;III)Lct; net/minecraft/src/Block/getSelectedBoundingBoxFromPool (Lnet/minecraft/src/World;III)Lnet/minecraft/src/AxisAlignedBB;
+MD: of/d (Ldd;III)Lct; net/minecraft/src/Block/getCollisionBoundingBoxFromPool (Lnet/minecraft/src/World;III)Lnet/minecraft/src/AxisAlignedBB;
+MD: of/a (Ldd;IIILct;Ljava/util/ArrayList;)V net/minecraft/src/Block/getCollidingBoundingBoxes (Lnet/minecraft/src/World;IIILnet/minecraft/src/AxisAlignedBB;Ljava/util/ArrayList;)V
+MD: of/a (IZ)Z net/minecraft/src/Block/canCollideCheck (IZ)Z
+MD: of/a (Ldd;IIILjava/util/Random;)V net/minecraft/src/Block/updateTick (Lnet/minecraft/src/World;IIILjava/util/Random;)V
+MD: of/b (Ldd;IIILjava/util/Random;)V net/minecraft/src/Block/randomDisplayTick (Lnet/minecraft/src/World;IIILjava/util/Random;)V
+MD: of/b (Ldd;IIII)V net/minecraft/src/Block/onBlockDestroyedByPlayer (Lnet/minecraft/src/World;IIII)V
+MD: of/a (Ldd;IIII)V net/minecraft/src/Block/onNeighborBlockChange (Lnet/minecraft/src/World;IIII)V
+MD: of/b_ (Ldd;IIII)V net/minecraft/src/Block/dropBlockAsItem (Lnet/minecraft/src/World;IIII)V
+MD: of/d (Ldd;IIII)V net/minecraft/src/Block/onBlockPlaced (Lnet/minecraft/src/World;IIII)V
+MD: of/a_ (Ldd;IIII)V net/minecraft/src/Block/harvestBlock (Lnet/minecraft/src/World;IIII)V
+MD: of/e (Ldd;III)V net/minecraft/src/Block/onBlockAdded (Lnet/minecraft/src/World;III)V
+MD: of/b (Ldd;III)V net/minecraft/src/Block/onBlockRemoval (Lnet/minecraft/src/World;III)V
+MD: of/c (Ldd;III)V net/minecraft/src/Block/onBlockDestroyedByExplosion (Lnet/minecraft/src/World;III)V
+MD: of/a (Lpz;III)V net/minecraft/src/Block/setBlockBoundsBasedOnState (Lnet/minecraft/src/IBlockAccess;III)V
+MD: of/a (Ljava/util/Random;)I net/minecraft/src/Block/quantityDropped (Ljava/util/Random;)I
+MD: of/a (ILjava/util/Random;)I net/minecraft/src/Block/idDropped (ILjava/util/Random;)I
+MD: of/a (Leh;)F net/minecraft/src/Block/blockStrength (Lnet/minecraft/src/EntityPlayer;)F
+MD: of/a (Lmm;)F net/minecraft/src/Block/getExplosionResistance (Lnet/minecraft/src/Entity;)F
+MD: of/a (Ldd;IIIIF)V net/minecraft/src/Block/dropBlockAsItemWithChance (Lnet/minecraft/src/World;IIIIF)V
+MD: of/a (Ldd;IIILar;Lar;)Lom; net/minecraft/src/Block/collisionRayTrace (Lnet/minecraft/src/World;IIILnet/minecraft/src/Vec3D;Lnet/minecraft/src/Vec3D;)Lnet/minecraft/src/MovingObjectPosition;
+MD: of/a (Lar;)Z net/minecraft/src/Block/isVecInsideYZBounds (Lnet/minecraft/src/Vec3D;)Z
+MD: of/b (Lar;)Z net/minecraft/src/Block/isVecInsideXZBounds (Lnet/minecraft/src/Vec3D;)Z
+MD: of/c (Lar;)Z net/minecraft/src/Block/isVecInsideXYBounds (Lnet/minecraft/src/Vec3D;)Z
+MD: of/a (Ldd;III)Z net/minecraft/src/Block/canPlaceBlockAt (Lnet/minecraft/src/World;III)Z
+MD: of/g (Ldd;III)Z net/minecraft/src/Block/canBlockStay (Lnet/minecraft/src/World;III)Z
+MD: of/a (Ldd;IIILeh;)Z net/minecraft/src/Block/blockActivated (Lnet/minecraft/src/World;IIILnet/minecraft/src/EntityPlayer;)Z
+MD: of/b (Ldd;IIILmm;)V net/minecraft/src/Block/onEntityWalking (Lnet/minecraft/src/World;IIILnet/minecraft/src/Entity;)V
+MD: of/b (Ldd;IIILeh;)V net/minecraft/src/Block/onBlockClicked (Lnet/minecraft/src/World;IIILnet/minecraft/src/EntityPlayer;)V
+MD: of/a (Ldd;IIILmm;)V net/minecraft/src/Block/onEntityCollidedWithBlock (Lnet/minecraft/src/World;IIILnet/minecraft/src/Entity;)V
+MD: of/a (Ldd;IIILhp;)V net/minecraft/src/Block/onBlockPlacedBy (Lnet/minecraft/src/World;IIILnet/minecraft/src/EntityLiving;)V
+MD: of/a (Ldd;IIILmm;Lar;)V net/minecraft/src/Block/velocityToAddToEntity (Lnet/minecraft/src/World;IIILnet/minecraft/src/Entity;Lnet/minecraft/src/Vec3D;)V
+MD: of/b (Lpz;III)I net/minecraft/src/Block/colorMultiplier (Lnet/minecraft/src/IBlockAccess;III)I
+MD: of/f ()V net/minecraft/src/Block/func_237_e ()V
+MD: of/a (Ljava/lang/String;)Lof; net/minecraft/src/Block/func_20012_a (Ljava/lang/String;)Lnet/minecraft/src/Block;
+MD: of/i ()Ljava/lang/String; net/minecraft/src/Block/func_20013_i ()Ljava/lang/String;
+FD: et/a net/minecraft/src/CraftingManager/instance
+FD: et/b net/minecraft/src/CraftingManager/recipes
+MD: et/a ()Let; net/minecraft/src/CraftingManager/getInstance ()Lnet/minecraft/src/CraftingManager;
+MD: et/a (Lfy;[Ljava/lang/Object;)V net/minecraft/src/CraftingManager/addRecipe (Lnet/minecraft/src/ItemStack;[Ljava/lang/Object;)V
+MD: et/a ([I)Lfy; net/minecraft/src/CraftingManager/craft ([I)Lnet/minecraft/src/ItemStack;
+FD: mm/a net/minecraft/src/Entity/field_864_a
+FD: mm/ax net/minecraft/src/Entity/field_620_ab
+FD: mm/b net/minecraft/src/Entity/nextStepDistance
+FD: mm/bo net/minecraft/src/Entity/ticksExisted
+FD: mm/bp net/minecraft/src/Entity/fireResistance
+FD: mm/bq net/minecraft/src/Entity/fire
+FD: mm/br net/minecraft/src/Entity/maxAir
+FD: mm/bt net/minecraft/src/Entity/field_9306_bj
+FD: mm/bu net/minecraft/src/Entity/air
+FD: mm/bz net/minecraft/src/Entity/chunkCoordX
+FD: mm/bA net/minecraft/src/Entity/chunkCoordY
+FD: mm/bB net/minecraft/src/Entity/chunkCoordZ
+FD: mm/bC net/minecraft/src/Entity/serverPosX
+FD: mm/bD net/minecraft/src/Entity/serverPosY
+FD: mm/bE net/minecraft/src/Entity/serverPosZ
+FD: mm/ay net/minecraft/src/Entity/renderDistanceWeight
+FD: mm/aD net/minecraft/src/Entity/prevPosX
+FD: mm/aE net/minecraft/src/Entity/prevPosY
+FD: mm/aF net/minecraft/src/Entity/prevPosZ
+FD: mm/aG net/minecraft/src/Entity/posX
+FD: mm/aH net/minecraft/src/Entity/posY
+FD: mm/aI net/minecraft/src/Entity/posZ
+FD: mm/aJ net/minecraft/src/Entity/motionX
+FD: mm/aK net/minecraft/src/Entity/motionY
+FD: mm/aL net/minecraft/src/Entity/motionZ
+FD: mm/bf net/minecraft/src/Entity/lastTickPosX
+FD: mm/bg net/minecraft/src/Entity/lastTickPosY
+FD: mm/bh net/minecraft/src/Entity/lastTickPosZ
+FD: mm/d net/minecraft/src/Entity/minecartType
+FD: mm/e net/minecraft/src/Entity/field_667_e
+FD: mm/az net/minecraft/src/Entity/preventEntitySpawning
+FD: mm/aR net/minecraft/src/Entity/onGround
+FD: mm/aS net/minecraft/src/Entity/isCollidedHorizontally
+FD: mm/aT net/minecraft/src/Entity/isCollidedVertically
+FD: mm/aU net/minecraft/src/Entity/isCollided
+FD: mm/aV net/minecraft/src/Entity/beenAttacked
+FD: mm/aW net/minecraft/src/Entity/field_9293_aM
+FD: mm/aX net/minecraft/src/Entity/isDead
+FD: mm/bd net/minecraft/src/Entity/entityWalks
+FD: mm/bk net/minecraft/src/Entity/noClip
+FD: mm/bm net/minecraft/src/Entity/unusedEntityBoolean
+FD: mm/bs net/minecraft/src/Entity/inWater
+FD: mm/c net/minecraft/src/Entity/field_862_c
+FD: mm/bx net/minecraft/src/Entity/isImmuneToFire
+FD: mm/by net/minecraft/src/Entity/addedToChunk
+FD: mm/bF net/minecraft/src/Entity/field_9300_bu
+FD: mm/bG net/minecraft/src/Entity/field_9299_bv
+FD: mm/bH net/minecraft/src/Entity/field_12240_bw
+FD: mm/aA net/minecraft/src/Entity/riddenByEntity
+FD: mm/aB net/minecraft/src/Entity/ridingEntity
+FD: mm/aC net/minecraft/src/Entity/worldObj
+FD: mm/aQ net/minecraft/src/Entity/boundingBox
+FD: mm/aM net/minecraft/src/Entity/rotationYaw
+FD: mm/aN net/minecraft/src/Entity/rotationPitch
+FD: mm/aO net/minecraft/src/Entity/prevRotationYaw
+FD: mm/aP net/minecraft/src/Entity/prevRotationPitch
+FD: mm/aY net/minecraft/src/Entity/yOffset
+FD: mm/aZ net/minecraft/src/Entity/width
+FD: mm/ba net/minecraft/src/Entity/height
+FD: mm/bb net/minecraft/src/Entity/prevDistanceWalkedModified
+FD: mm/bc net/minecraft/src/Entity/distanceWalkedModified
+FD: mm/be net/minecraft/src/Entity/fallDistance
+FD: mm/bi net/minecraft/src/Entity/field_9287_aY
+FD: mm/bj net/minecraft/src/Entity/stepHeight
+FD: mm/bl net/minecraft/src/Entity/entityCollisionReduction
+FD: mm/bn net/minecraft/src/Entity/rand
+FD: mm/bv net/minecraft/src/Entity/field_20047_bv
+FD: mm/bw net/minecraft/src/Entity/skinUrl
+MD: mm/a (Ldd;)V net/minecraft/src/Entity/setWorld (Lnet/minecraft/src/World;)V
+MD: mm/b (Leh;)V net/minecraft/src/Entity/onCollideWithPlayer (Lnet/minecraft/src/EntityPlayer;)V
+MD: mm/g (Lmm;)V net/minecraft/src/Entity/applyEntityCollision (Lnet/minecraft/src/Entity;)V
+MD: mm/d (Ljd;)V net/minecraft/src/Entity/writeToNBT (Lnet/minecraft/src/NBTTagCompound;)V
+MD: mm/e (Ljd;)V net/minecraft/src/Entity/readFromNBT (Lnet/minecraft/src/NBTTagCompound;)V
+MD: mm/b (Ljd;)V net/minecraft/src/Entity/readEntityFromNBT (Lnet/minecraft/src/NBTTagCompound;)V
+MD: mm/a (Ljd;)V net/minecraft/src/Entity/writeEntityToNBT (Lnet/minecraft/src/NBTTagCompound;)V
+MD: mm/h (Lmm;)V net/minecraft/src/Entity/mountEntity (Lnet/minecraft/src/Entity;)V
+MD: mm/equals (Ljava/lang/Object;)Z net/minecraft/src/Entity/equals (Ljava/lang/Object;)Z
+MD: mm/hashCode ()I net/minecraft/src/Entity/hashCode ()I
+MD: mm/u ()V net/minecraft/src/Entity/preparePlayerToSpawn ()V
+MD: mm/C ()V net/minecraft/src/Entity/setEntityDead ()V
+MD: mm/e_ ()V net/minecraft/src/Entity/onUpdate ()V
+MD: mm/E ()V net/minecraft/src/Entity/func_391_y ()V
+MD: mm/M ()V net/minecraft/src/Entity/setOnFireFromLava ()V
+MD: mm/K ()V net/minecraft/src/Entity/func_4034_G ()V
+MD: mm/O ()V net/minecraft/src/Entity/setBeenAttacked ()V
+MD: mm/t ()V net/minecraft/src/Entity/func_350_p ()V
+MD: mm/j_ ()V net/minecraft/src/Entity/func_366_i_ ()V
+MD: mm/q ()V net/minecraft/src/Entity/setInPortal ()V
+MD: mm/g ()V net/minecraft/src/Entity/performHurtAnimation ()V
+MD: mm/s ()V net/minecraft/src/Entity/func_20046_s ()V
+MD: mm/a (FF)V net/minecraft/src/Entity/setSize (FF)V
+MD: mm/c (FF)V net/minecraft/src/Entity/setRotation (FF)V
+MD: mm/d (FF)V net/minecraft/src/Entity/func_346_d (FF)V
+MD: mm/b (DDD)V net/minecraft/src/Entity/setPosition (DDD)V
+MD: mm/d (DDD)V net/minecraft/src/Entity/moveEntity (DDD)V
+MD: mm/g (DDD)V net/minecraft/src/Entity/addVelocity (DDD)V
+MD: mm/a (DDD)V net/minecraft/src/Entity/setVelocity (DDD)V
+MD: mm/c (DDD)Z net/minecraft/src/Entity/isOffsetPositionInLiquid (DDD)Z
+MD: mm/a (DZ)V net/minecraft/src/Entity/updateFallState (DZ)V
+MD: mm/p ()Z net/minecraft/src/Entity/isSneaking ()Z
+MD: mm/h_ ()Z net/minecraft/src/Entity/handleWaterMovement ()Z
+MD: mm/N ()Z net/minecraft/src/Entity/handleLavaMovement ()Z
+MD: mm/n_ ()Z net/minecraft/src/Entity/canBeCollidedWith ()Z
+MD: mm/d_ ()Z net/minecraft/src/Entity/canBePushed ()Z
+MD: mm/H ()Z net/minecraft/src/Entity/isEntityAlive ()Z
+MD: mm/Q ()Z net/minecraft/src/Entity/func_345_I ()Z
+MD: mm/e ()Lct; net/minecraft/src/Entity/func_372_f_ ()Lnet/minecraft/src/AxisAlignedBB;
+MD: mm/L ()Lar; net/minecraft/src/Entity/func_4037_H ()Lnet/minecraft/src/Vec3D;
+MD: mm/a (I)V net/minecraft/src/Entity/dealFireDamage (I)V
+MD: mm/c (F)V net/minecraft/src/Entity/fall (F)V
+MD: mm/a (Lhl;)Z net/minecraft/src/Entity/isInsideOfMaterial (Lnet/minecraft/src/Material;)Z
+MD: mm/a (Lar;)Z net/minecraft/src/Entity/isInRangeToRenderVec3D (Lnet/minecraft/src/Vec3D;)Z
+MD: mm/c (Ljd;)Z net/minecraft/src/Entity/func_358_c (Lnet/minecraft/src/NBTTagCompound;)Z
+MD: mm/a (Leh;)Z net/minecraft/src/Entity/interact (Lnet/minecraft/src/EntityPlayer;)Z
+MD: mm/x ()F net/minecraft/src/Entity/func_373_s ()F
+MD: mm/i_ ()F net/minecraft/src/Entity/func_392_h_ ()F
+MD: mm/k_ ()F net/minecraft/src/Entity/func_4035_j_ ()F
+MD: mm/a (FFF)V net/minecraft/src/Entity/func_351_a (FFF)V
+MD: mm/a (F)F net/minecraft/src/Entity/getEntityBrightness (F)F
+MD: mm/b (DDDFF)V net/minecraft/src/Entity/setPositionAndRotation (DDDFF)V
+MD: mm/c (DDDFF)V net/minecraft/src/Entity/setLocationAndAngles (DDDFF)V
+MD: mm/e (Lmm;)F net/minecraft/src/Entity/getDistanceToEntity (Lnet/minecraft/src/Entity;)F
+MD: mm/e (DDD)D net/minecraft/src/Entity/getDistanceSq (DDD)D
+MD: mm/f (DDD)D net/minecraft/src/Entity/getDistance (DDD)D
+MD: mm/f (Lmm;)D net/minecraft/src/Entity/getDistanceSqToEntity (Lnet/minecraft/src/Entity;)D
+MD: mm/a (Lmm;I)Z net/minecraft/src/Entity/attackEntityFrom (Lnet/minecraft/src/Entity;I)Z
+MD: mm/c (Lmm;I)V net/minecraft/src/Entity/addToPlayerScore (Lnet/minecraft/src/Entity;I)V
+MD: mm/a (D)Z net/minecraft/src/Entity/isInRangeToRenderDist (D)Z
+MD: mm/D ()Ljava/lang/String; net/minecraft/src/Entity/getEntityTexture ()Ljava/lang/String;
+MD: mm/P ()Ljava/lang/String; net/minecraft/src/Entity/getEntityString ()Ljava/lang/String;
+MD: mm/a ([D)Lmo; net/minecraft/src/Entity/func_375_a ([D)Lnet/minecraft/src/NBTTagList;
+MD: mm/a ([F)Lmo; net/minecraft/src/Entity/func_377_a ([F)Lnet/minecraft/src/NBTTagList;
+MD: mm/b (II)Leu; net/minecraft/src/Entity/dropItem (II)Lnet/minecraft/src/EntityItem;
+MD: mm/a (IIF)Leu; net/minecraft/src/Entity/dropItemWithOffset (IIF)Lnet/minecraft/src/EntityItem;
+MD: mm/a (Lmm;)Lct; net/minecraft/src/Entity/func_383_b_ (Lnet/minecraft/src/Entity;)Lnet/minecraft/src/AxisAlignedBB;
+MD: mm/A ()D net/minecraft/src/Entity/getYOffset ()D
+MD: mm/j ()D net/minecraft/src/Entity/getMountedYOffset ()D
+MD: mm/a (DDDFFI)V net/minecraft/src/Entity/setPositionAndRotation2 (DDDFFI)V
+MD: mm/a (B)V net/minecraft/src/Entity/func_9282_a (B)V
+MD: mm/c (II)V net/minecraft/src/Entity/func_20045_c (II)V
+FD: hp/y net/minecraft/src/EntityLiving/field_9366_o
+FD: hp/O net/minecraft/src/EntityLiving/field_9347_E
+FD: hp/T net/minecraft/src/EntityLiving/health
+FD: hp/U net/minecraft/src/EntityLiving/prevHealth
+FD: hp/V net/minecraft/src/EntityLiving/hurtTime
+FD: hp/W net/minecraft/src/EntityLiving/maxHurtTime
+FD: hp/Y net/minecraft/src/EntityLiving/deathTime
+FD: hp/Z net/minecraft/src/EntityLiving/attackTime
+FD: hp/ad net/minecraft/src/EntityLiving/field_9326_T
+FD: hp/ai net/minecraft/src/EntityLiving/field_9324_Y
+FD: hp/ap net/minecraft/src/EntityLiving/field_9346_af
+FD: hp/aq net/minecraft/src/EntityLiving/field_9344_ag
+FD: hp/z net/minecraft/src/EntityLiving/field_9365_p
+FD: hp/A net/minecraft/src/EntityLiving/field_9364_q
+FD: hp/B net/minecraft/src/EntityLiving/field_9363_r
+FD: hp/C net/minecraft/src/EntityLiving/renderYawOffset
+FD: hp/D net/minecraft/src/EntityLiving/prevRenderYawOffset
+FD: hp/E net/minecraft/src/EntityLiving/field_9362_u
+FD: hp/F net/minecraft/src/EntityLiving/field_9361_v
+FD: hp/G net/minecraft/src/EntityLiving/field_9360_w
+FD: hp/H net/minecraft/src/EntityLiving/field_9359_x
+FD: hp/L net/minecraft/src/EntityLiving/field_9353_B
+FD: hp/N net/minecraft/src/EntityLiving/field_9349_D
+FD: hp/P net/minecraft/src/EntityLiving/field_9345_F
+FD: hp/R net/minecraft/src/EntityLiving/prevSwingProgress
+FD: hp/S net/minecraft/src/EntityLiving/swingProgress
+FD: hp/X net/minecraft/src/EntityLiving/attackedAtYaw
+FD: hp/aa net/minecraft/src/EntityLiving/field_9329_Q
+FD: hp/ab net/minecraft/src/EntityLiving/field_9328_R
+FD: hp/ae net/minecraft/src/EntityLiving/field_9325_U
+FD: hp/af net/minecraft/src/EntityLiving/field_705_Q
+FD: hp/ag net/minecraft/src/EntityLiving/field_704_R
+FD: hp/ah net/minecraft/src/EntityLiving/field_703_S
+FD: hp/ao net/minecraft/src/EntityLiving/field_9348_ae
+FD: hp/ar net/minecraft/src/EntityLiving/moveStrafing
+FD: hp/as net/minecraft/src/EntityLiving/moveForward
+FD: hp/at net/minecraft/src/EntityLiving/randomYawVelocity
+FD: hp/av net/minecraft/src/EntityLiving/defaultPitch
+FD: hp/aw net/minecraft/src/EntityLiving/moveSpeed
+FD: hp/I net/minecraft/src/EntityLiving/field_9358_y
+FD: hp/K net/minecraft/src/EntityLiving/unusedEntityLivingBoolean
+FD: hp/Q net/minecraft/src/EntityLiving/field_9343_G
+FD: hp/ac net/minecraft/src/EntityLiving/field_9327_S
+FD: hp/au net/minecraft/src/EntityLiving/isJumping
+FD: hp/J net/minecraft/src/EntityLiving/texture
+FD: hp/M net/minecraft/src/EntityLiving/field_9351_C
+FD: hp/aj net/minecraft/src/EntityLiving/field_9323_Z
+FD: hp/ak net/minecraft/src/EntityLiving/field_9356_aa
+FD: hp/al net/minecraft/src/EntityLiving/field_9354_ab
+FD: hp/am net/minecraft/src/EntityLiving/field_9352_ac
+FD: hp/an net/minecraft/src/EntityLiving/field_9350_ad
+MD: hp/b (Lmm;)V net/minecraft/src/EntityLiving/onDeath (Lnet/minecraft/src/Entity;)V
+MD: hp/d (Lmm;)Z net/minecraft/src/EntityLiving/canEntityBeSeen (Lnet/minecraft/src/Entity;)Z
+MD: hp/d ()Ljava/lang/String; net/minecraft/src/EntityLiving/getLivingSound ()Ljava/lang/String;
+MD: hp/f_ ()Ljava/lang/String; net/minecraft/src/EntityLiving/getHurtSound ()Ljava/lang/String;
+MD: hp/f ()Ljava/lang/String; net/minecraft/src/EntityLiving/getDeathSound ()Ljava/lang/String;
+MD: hp/G ()Z net/minecraft/src/EntityLiving/isOnLadder ()Z
+MD: hp/a ()Z net/minecraft/src/EntityLiving/getCanSpawnHere ()Z
+MD: hp/h ()F net/minecraft/src/EntityLiving/getSoundVolume ()F
+MD: hp/b ()I net/minecraft/src/EntityLiving/func_421_b ()I
+MD: hp/g_ ()I net/minecraft/src/EntityLiving/getDropItemId ()I
+MD: hp/i ()I net/minecraft/src/EntityLiving/getMaxSpawnedInChunk ()I
+MD: hp/F ()V net/minecraft/src/EntityLiving/spawnExplosionParticle ()V
+MD: hp/k ()V net/minecraft/src/EntityLiving/onLivingUpdate ()V
+MD: hp/I ()V net/minecraft/src/EntityLiving/func_424_C ()V
+MD: hp/b_ ()V net/minecraft/src/EntityLiving/updatePlayerActionState ()V
+MD: hp/J ()V net/minecraft/src/EntityLiving/func_6392_F ()V
+MD: hp/b (FF)V net/minecraft/src/EntityLiving/moveEntityWithHeading (FF)V
+MD: hp/c (I)V net/minecraft/src/EntityLiving/heal (I)V
+MD: hp/b (I)V net/minecraft/src/EntityLiving/damageEntity (I)V
+MD: hp/a (Lmm;IDD)V net/minecraft/src/EntityLiving/func_434_a (Lnet/minecraft/src/Entity;IDD)V
+MD: hp/b (Lmm;F)V net/minecraft/src/EntityLiving/faceEntity (Lnet/minecraft/src/Entity;F)V
+MD: hp/b (FFF)F net/minecraft/src/EntityLiving/updateRotation (FFF)F
+MD: hp/d (F)F net/minecraft/src/EntityLiving/getSwingProgress (F)F
+MD: hp/e (F)Lar; net/minecraft/src/EntityLiving/getPosition (F)Lnet/minecraft/src/Vec3D;
+MD: hp/f (F)Lar; net/minecraft/src/EntityLiving/getLook (F)Lnet/minecraft/src/Vec3D;
+MD: hp/l ()Lfy; net/minecraft/src/EntityLiving/getHeldItem ()Lnet/minecraft/src/ItemStack;
+MD: hp/a (DF)Lom; net/minecraft/src/EntityLiving/rayTrace (DF)Lnet/minecraft/src/MovingObjectPosition;
+FD: eh/f net/minecraft/src/EntityPlayer/inventory
+FD: eh/g net/minecraft/src/EntityPlayer/field_20069_g
+FD: eh/h net/minecraft/src/EntityPlayer/field_20068_h
+FD: eh/x net/minecraft/src/EntityPlayer/fishEntity
+FD: eh/i net/minecraft/src/EntityPlayer/field_9371_f
+FD: eh/j net/minecraft/src/EntityPlayer/score
+FD: eh/n net/minecraft/src/EntityPlayer/swingProgressInt
+FD: eh/p net/minecraft/src/EntityPlayer/dimension
+FD: eh/a net/minecraft/src/EntityPlayer/damageRemainder
+FD: eh/k net/minecraft/src/EntityPlayer/field_775_e
+FD: eh/l net/minecraft/src/EntityPlayer/field_774_f
+FD: eh/m net/minecraft/src/EntityPlayer/isSwinging
+FD: eh/o net/minecraft/src/EntityPlayer/field_771_i
+FD: eh/q net/minecraft/src/EntityPlayer/field_20067_q
+FD: eh/r net/minecraft/src/EntityPlayer/field_20066_r
+FD: eh/s net/minecraft/src/EntityPlayer/field_20065_s
+FD: eh/t net/minecraft/src/EntityPlayer/field_20064_t
+FD: eh/u net/minecraft/src/EntityPlayer/field_20063_u
+FD: eh/v net/minecraft/src/EntityPlayer/field_20062_v
+FD: eh/w net/minecraft/src/EntityPlayer/field_20061_w
+MD: eh/i (Lmm;)V net/minecraft/src/EntityPlayer/func_451_h (Lnet/minecraft/src/Entity;)V
+MD: eh/a (Lfy;)V net/minecraft/src/EntityPlayer/dropPlayerItem (Lnet/minecraft/src/ItemStack;)V
+MD: eh/a (Leu;)V net/minecraft/src/EntityPlayer/joinEntityItemWithWorld (Lnet/minecraft/src/EntityItem;)V
+MD: eh/a (Lhs;)V net/minecraft/src/EntityPlayer/displayGUIChest (Lnet/minecraft/src/IInventory;)V
+MD: eh/a (Lmj;)V net/minecraft/src/EntityPlayer/displayGUIFurnace (Lnet/minecraft/src/TileEntityFurnace;)V
+MD: eh/a (Lqq;)V net/minecraft/src/EntityPlayer/displayGUIEditSign (Lnet/minecraft/src/TileEntitySign;)V
+MD: eh/a_ (Lmm;)V net/minecraft/src/EntityPlayer/useCurrentItemOnEntity (Lnet/minecraft/src/Entity;)V
+MD: eh/c (Lmm;)V net/minecraft/src/EntityPlayer/attackTargetEntityWithCurrentItem (Lnet/minecraft/src/Entity;)V
+MD: eh/b (Lfy;)V net/minecraft/src/EntityPlayer/func_20058_b (Lnet/minecraft/src/ItemStack;)V
+MD: eh/m ()V net/minecraft/src/EntityPlayer/func_20059_m ()V
+MD: eh/w ()V net/minecraft/src/EntityPlayer/func_20060_w ()V
+MD: eh/z ()V net/minecraft/src/EntityPlayer/destroyCurrentEquippedItem ()V
+MD: eh/B ()V net/minecraft/src/EntityPlayer/swingItem ()V
+MD: eh/r ()V net/minecraft/src/EntityPlayer/respawnPlayer ()V
+MD: eh/v ()I net/minecraft/src/EntityPlayer/getScore ()I
+MD: eh/b (Lmm;I)V net/minecraft/src/EntityPlayer/onItemPickup (Lnet/minecraft/src/Entity;I)V
+MD: eh/a (Lfy;Z)V net/minecraft/src/EntityPlayer/dropPlayerItemWithRandomChoice (Lnet/minecraft/src/ItemStack;Z)V
+MD: eh/a (Lof;)F net/minecraft/src/EntityPlayer/getCurrentPlayerStrVsBlock (Lnet/minecraft/src/Block;)F
+MD: eh/b (Lof;)Z net/minecraft/src/EntityPlayer/canHarvestBlock (Lnet/minecraft/src/Block;)Z
+MD: eh/a (III)V net/minecraft/src/EntityPlayer/displayWorkbenchGUI (III)V
+MD: eh/y ()Lfy; net/minecraft/src/EntityPlayer/getCurrentEquippedItem ()Lnet/minecraft/src/ItemStack;
+FD: bs/a net/minecraft/src/EntityPlayerSP/movementInput
+FD: bs/b net/minecraft/src/EntityPlayerSP/mc
+FD: bs/c net/minecraft/src/EntityPlayerSP/field_9373_b
+FD: bs/bI net/minecraft/src/EntityPlayerSP/inPortal
+FD: bs/d net/minecraft/src/EntityPlayerSP/timeInPortal
+FD: bs/e net/minecraft/src/EntityPlayerSP/prevTimeInPortal
+MD: bs/m_ ()V net/minecraft/src/EntityPlayerSP/resetPlayerKeyState ()V
+MD: bs/o ()V net/minecraft/src/EntityPlayerSP/func_6420_o ()V
+MD: bs/a (IZ)V net/minecraft/src/EntityPlayerSP/handleKeyPress (IZ)V
+MD: bs/n ()I net/minecraft/src/EntityPlayerSP/getPlayerArmorValue ()I
+MD: bs/a (Ljava/lang/String;)V net/minecraft/src/EntityPlayerSP/sendChatMessage (Ljava/lang/String;)V
+MD: bs/a_ (I)V net/minecraft/src/EntityPlayerSP/setHealth (I)V
+FD: kq/h net/minecraft/src/EntityRenderer/mc
+FD: kq/i net/minecraft/src/EntityRenderer/farPlaneDistance
+FD: kq/e net/minecraft/src/EntityRenderer/field_4270_e
+FD: kq/f net/minecraft/src/EntityRenderer/field_4269_f
+FD: kq/g net/minecraft/src/EntityRenderer/field_4268_g
+FD: kq/n net/minecraft/src/EntityRenderer/field_1382_n
+FD: kq/o net/minecraft/src/EntityRenderer/field_1381_o
+FD: kq/a net/minecraft/src/EntityRenderer/itemRenderer
+FD: kq/k net/minecraft/src/EntityRenderer/field_1385_k
+FD: kq/j net/minecraft/src/EntityRenderer/field_1386_j
+FD: kq/b net/minecraft/src/EntityRenderer/field_1394_b
+FD: kq/c net/minecraft/src/EntityRenderer/field_1393_c
+FD: kq/l net/minecraft/src/EntityRenderer/field_1384_l
+FD: kq/m net/minecraft/src/EntityRenderer/random
+FD: kq/d net/minecraft/src/EntityRenderer/field_1392_d
+MD: kq/a ()V net/minecraft/src/EntityRenderer/func_911_a ()V
+MD: kq/c ()V net/minecraft/src/EntityRenderer/renderFancyGraphics ()V
+MD: kq/b ()V net/minecraft/src/EntityRenderer/func_905_b ()V
+MD: kq/a (F)V net/minecraft/src/EntityRenderer/getMouseOver (F)V
+MD: kq/e (F)V net/minecraft/src/EntityRenderer/hurtCameraEffect (F)V
+MD: kq/f (F)V net/minecraft/src/EntityRenderer/setupViewBobbing (F)V
+MD: kq/g (F)V net/minecraft/src/EntityRenderer/orientCamera (F)V
+MD: kq/b (F)V net/minecraft/src/EntityRenderer/func_4136_b (F)V
+MD: kq/c (F)V net/minecraft/src/EntityRenderer/renderWorld (F)V
+MD: kq/h (F)V net/minecraft/src/EntityRenderer/updateFogColor (F)V
+MD: kq/d (F)F net/minecraft/src/EntityRenderer/func_914_d (F)F
+MD: kq/a (FI)V net/minecraft/src/EntityRenderer/setupCameraTransform (FI)V
+MD: kq/b (FI)V net/minecraft/src/EntityRenderer/func_4135_b (FI)V
+MD: kq/a (I)V net/minecraft/src/EntityRenderer/func_4140_a (I)V
+MD: kq/a (FFFF)Ljava/nio/FloatBuffer; net/minecraft/src/EntityRenderer/func_908_a (FFFF)Ljava/nio/FloatBuffer;
+FD: mi/b net/minecraft/src/FontRenderer/charWidth
+FD: mi/a net/minecraft/src/FontRenderer/fontTextureName
+FD: mi/c net/minecraft/src/FontRenderer/fontDisplayLists
+FD: mi/d net/minecraft/src/FontRenderer/buffer
+MD: mi/a (Ljava/lang/String;III)V net/minecraft/src/FontRenderer/drawStringWithShadow (Ljava/lang/String;III)V
+MD: mi/b (Ljava/lang/String;III)V net/minecraft/src/FontRenderer/drawString (Ljava/lang/String;III)V
+MD: mi/a (Ljava/lang/String;IIIZ)V net/minecraft/src/FontRenderer/renderString (Ljava/lang/String;IIIZ)V
+MD: mi/a (Ljava/lang/String;)I net/minecraft/src/FontRenderer/getStringWidth (Ljava/lang/String;)I
+FD: ha/z net/minecraft/src/GameSettings/field_20105_z
+FD: ha/A net/minecraft/src/GameSettings/field_20106_A
+FD: ha/a net/minecraft/src/GameSettings/musicVolume
+FD: ha/b net/minecraft/src/GameSettings/soundVolume
+FD: ha/c net/minecraft/src/GameSettings/mouseSensitivity
+FD: ha/d net/minecraft/src/GameSettings/invertMouse
+FD: ha/f net/minecraft/src/GameSettings/viewBobbing
+FD: ha/g net/minecraft/src/GameSettings/anaglyph
+FD: ha/h net/minecraft/src/GameSettings/limitFramerate
+FD: ha/i net/minecraft/src/GameSettings/fancyGraphics
+FD: ha/x net/minecraft/src/GameSettings/thirdPersonView
+FD: ha/e net/minecraft/src/GameSettings/renderDistance
+FD: ha/w net/minecraft/src/GameSettings/difficulty
+FD: ha/j net/minecraft/src/GameSettings/skin
+FD: ha/y net/minecraft/src/GameSettings/lastServer
+FD: ha/k net/minecraft/src/GameSettings/keyBindForward
+FD: ha/l net/minecraft/src/GameSettings/keyBindLeft
+FD: ha/m net/minecraft/src/GameSettings/keyBindBack
+FD: ha/n net/minecraft/src/GameSettings/keyBindRight
+FD: ha/o net/minecraft/src/GameSettings/keyBindJump
+FD: ha/p net/minecraft/src/GameSettings/keyBindInventory
+FD: ha/q net/minecraft/src/GameSettings/keyBindDrop
+FD: ha/r net/minecraft/src/GameSettings/keyBindChat
+FD: ha/s net/minecraft/src/GameSettings/keyBindToggleFog
+FD: ha/t net/minecraft/src/GameSettings/keyBindSneak
+FD: ha/u net/minecraft/src/GameSettings/keyBindings
+FD: ha/v net/minecraft/src/GameSettings/mc
+FD: ha/B net/minecraft/src/GameSettings/optionsFile
+MD: ha/a ()V net/minecraft/src/GameSettings/loadOptions ()V
+MD: ha/b ()V net/minecraft/src/GameSettings/saveOptions ()V
+MD: ha/a (I)Ljava/lang/String; net/minecraft/src/GameSettings/func_20102_a (I)Ljava/lang/String;
+MD: ha/b (I)Ljava/lang/String; net/minecraft/src/GameSettings/getOptionDisplayString (I)Ljava/lang/String;
+MD: ha/a (II)V net/minecraft/src/GameSettings/setKeyBinding (II)V
+MD: ha/a (Lfb;F)V net/minecraft/src/GameSettings/setOptionFloatValue (Lnet/minecraft/src/EnumOptions;F)V
+MD: ha/a (Lfb;I)V net/minecraft/src/GameSettings/setOptionValue (Lnet/minecraft/src/EnumOptions;I)V
+MD: ha/a (Lfb;)F net/minecraft/src/GameSettings/func_20104_a (Lnet/minecraft/src/EnumOptions;)F
+MD: ha/b (Lfb;)Z net/minecraft/src/GameSettings/func_20103_b (Lnet/minecraft/src/EnumOptions;)Z
+MD: ha/c (Lfb;)Ljava/lang/String; net/minecraft/src/GameSettings/getKeyBinding (Lnet/minecraft/src/EnumOptions;)Ljava/lang/String;
+MD: ha/a (Ljava/lang/String;)F net/minecraft/src/GameSettings/parseFloat (Ljava/lang/String;)F
+FD: np/j net/minecraft/src/Gui/zLevel
+MD: np/a (IIIII)V net/minecraft/src/Gui/drawRect (IIIII)V
+MD: np/a (IIIIII)V net/minecraft/src/Gui/drawGradientRect (IIIIII)V
+MD: np/b (IIIIII)V net/minecraft/src/Gui/drawTexturedModalRect (IIIIII)V
+MD: np/a (Lmi;Ljava/lang/String;III)V net/minecraft/src/Gui/drawCenteredString (Lnet/minecraft/src/FontRenderer;Ljava/lang/String;III)V
+MD: np/b (Lmi;Ljava/lang/String;III)V net/minecraft/src/Gui/drawString (Lnet/minecraft/src/FontRenderer;Ljava/lang/String;III)V
+FD: gr/a net/minecraft/src/GuiButton/width
+FD: gr/b net/minecraft/src/GuiButton/height
+FD: gr/c net/minecraft/src/GuiButton/xPosition
+FD: gr/d net/minecraft/src/GuiButton/yPosition
+FD: gr/f net/minecraft/src/GuiButton/id
+FD: gr/e net/minecraft/src/GuiButton/displayString
+FD: gr/g net/minecraft/src/GuiButton/enabled
+FD: gr/h net/minecraft/src/GuiButton/enabled2
+MD: gr/a (Z)I net/minecraft/src/GuiButton/getHoverState (Z)I
+MD: gr/a (Lnet/minecraft/client/Minecraft;II)V net/minecraft/src/GuiButton/drawButton (Lnet/minecraft/client/Minecraft;II)V
+MD: gr/b (Lnet/minecraft/client/Minecraft;II)V net/minecraft/src/GuiButton/mouseDragged (Lnet/minecraft/client/Minecraft;II)V
+MD: gr/a (II)V net/minecraft/src/GuiButton/mouseReleased (II)V
+MD: gr/c (Lnet/minecraft/client/Minecraft;II)Z net/minecraft/src/GuiButton/mousePressed (Lnet/minecraft/client/Minecraft;II)Z
+FD: oa/d net/minecraft/src/GuiIngame/itemRenderer
+FD: oa/e net/minecraft/src/GuiIngame/chatMessageList
+FD: oa/f net/minecraft/src/GuiIngame/rand
+FD: oa/g net/minecraft/src/GuiIngame/mc
+FD: oa/a net/minecraft/src/GuiIngame/field_933_a
+FD: oa/i net/minecraft/src/GuiIngame/field_9420_i
+FD: oa/h net/minecraft/src/GuiIngame/updateCounter
+FD: oa/k net/minecraft/src/GuiIngame/field_9419_j
+FD: oa/b net/minecraft/src/GuiIngame/field_6446_b
+FD: oa/c net/minecraft/src/GuiIngame/field_931_c
+MD: oa/a (FZII)V net/minecraft/src/GuiIngame/renderGameOverlay (FZII)V
+MD: oa/a (II)V net/minecraft/src/GuiIngame/func_4063_a (II)V
+MD: oa/a (FII)V net/minecraft/src/GuiIngame/func_4064_a (FII)V
+MD: oa/b (FII)V net/minecraft/src/GuiIngame/func_4065_b (FII)V
+MD: oa/a (IIIF)V net/minecraft/src/GuiIngame/func_554_a (IIIF)V
+MD: oa/a ()V net/minecraft/src/GuiIngame/func_555_a ()V
+MD: oa/a (Ljava/lang/String;)V net/minecraft/src/GuiIngame/addChatMessage (Ljava/lang/String;)V
+MD: oa/b (Ljava/lang/String;)V net/minecraft/src/GuiIngame/func_553_b (Ljava/lang/String;)V
+FD: br/b net/minecraft/src/GuiScreen/mc
+FD: br/c net/minecraft/src/GuiScreen/width
+FD: br/d net/minecraft/src/GuiScreen/height
+FD: br/e net/minecraft/src/GuiScreen/controlList
+FD: br/f net/minecraft/src/GuiScreen/field_948_f
+FD: br/g net/minecraft/src/GuiScreen/fontRenderer
+FD: br/a net/minecraft/src/GuiScreen/selectedButton
+MD: br/a ()V net/minecraft/src/GuiScreen/initGui ()V
+MD: br/d ()V net/minecraft/src/GuiScreen/handleInput ()V
+MD: br/e ()V net/minecraft/src/GuiScreen/handleMouseInput ()V
+MD: br/f ()V net/minecraft/src/GuiScreen/handleKeyboardInput ()V
+MD: br/g ()V net/minecraft/src/GuiScreen/updateScreen ()V
+MD: br/h ()V net/minecraft/src/GuiScreen/onGuiClosed ()V
+MD: br/i ()V net/minecraft/src/GuiScreen/drawDefaultBackground ()V
+MD: br/a (IIF)V net/minecraft/src/GuiScreen/drawScreen (IIF)V
+MD: br/a (CI)V net/minecraft/src/GuiScreen/keyTyped (CI)V
+MD: br/c ()Ljava/lang/String; net/minecraft/src/GuiScreen/getClipboardString ()Ljava/lang/String;
+MD: br/a (III)V net/minecraft/src/GuiScreen/mouseClicked (III)V
+MD: br/b (III)V net/minecraft/src/GuiScreen/mouseMovedOrUp (III)V
+MD: br/a (Lgr;)V net/minecraft/src/GuiScreen/actionPerformed (Lnet/minecraft/src/GuiButton;)V
+MD: br/a (Lnet/minecraft/client/Minecraft;II)V net/minecraft/src/GuiScreen/setWorldAndResolution (Lnet/minecraft/client/Minecraft;II)V
+MD: br/a (I)V net/minecraft/src/GuiScreen/func_567_a (I)V
+MD: br/b (I)V net/minecraft/src/GuiScreen/drawBackground (I)V
+MD: br/b ()Z net/minecraft/src/GuiScreen/doesGuiPauseGame ()Z
+MD: br/a (ZI)V net/minecraft/src/GuiScreen/deleteWorld (ZI)V
+FD: fx/a net/minecraft/src/InventoryPlayer/mainInventory
+FD: fx/b net/minecraft/src/InventoryPlayer/armorInventory
+FD: fx/c net/minecraft/src/InventoryPlayer/currentItem
+FD: fx/e net/minecraft/src/InventoryPlayer/player
+FD: fx/f net/minecraft/src/InventoryPlayer/field_20077_f
+FD: fx/d net/minecraft/src/InventoryPlayer/inventoryChanged
+MD: fx/b (Lmo;)V net/minecraft/src/InventoryPlayer/readFromNBT (Lnet/minecraft/src/NBTTagList;)V
+MD: fx/b (Lfy;)V net/minecraft/src/InventoryPlayer/func_20076_b (Lnet/minecraft/src/ItemStack;)V
+MD: fx/a ()Lfy; net/minecraft/src/InventoryPlayer/getCurrentItem ()Lnet/minecraft/src/ItemStack;
+MD: fx/i ()Lfy; net/minecraft/src/InventoryPlayer/func_20075_i ()Lnet/minecraft/src/ItemStack;
+MD: fx/f (I)I net/minecraft/src/InventoryPlayer/getInventorySlotContainItem (I)I
+MD: fx/g (I)I net/minecraft/src/InventoryPlayer/getFirstPartialMatchingStack (I)I
+MD: fx/j ()I net/minecraft/src/InventoryPlayer/getFirstEmptyStack ()I
+MD: fx/f ()I net/minecraft/src/InventoryPlayer/getTotalArmorValue ()I
+MD: fx/a (IZ)V net/minecraft/src/InventoryPlayer/setCurrentItem (IZ)V
+MD: fx/a (I)V net/minecraft/src/InventoryPlayer/changeCurrentItem (I)V
+MD: fx/e (I)V net/minecraft/src/InventoryPlayer/damageArmor (I)V
+MD: fx/b (II)I net/minecraft/src/InventoryPlayer/addItemsToInventory (II)I
+MD: fx/b ()V net/minecraft/src/InventoryPlayer/decrementAnimations ()V
+MD: fx/g ()V net/minecraft/src/InventoryPlayer/dropAllItems ()V
+MD: fx/b (I)Z net/minecraft/src/InventoryPlayer/consumeInventoryItem (I)Z
+MD: fx/a (Lfy;)Z net/minecraft/src/InventoryPlayer/addItemStackToInventory (Lnet/minecraft/src/ItemStack;)Z
+MD: fx/b (Lof;)Z net/minecraft/src/InventoryPlayer/canHarvestBlock (Lnet/minecraft/src/Block;)Z
+MD: fx/a (Lof;)F net/minecraft/src/InventoryPlayer/getStrVsBlock (Lnet/minecraft/src/Block;)F
+MD: fx/a (Lmo;)Lmo; net/minecraft/src/InventoryPlayer/writeToNBT (Lnet/minecraft/src/NBTTagList;)Lnet/minecraft/src/NBTTagList;
+MD: fx/d (I)Lfy; net/minecraft/src/InventoryPlayer/armorItemInSlot (I)Lnet/minecraft/src/ItemStack;
+MD: fx/a (Lmm;)I net/minecraft/src/InventoryPlayer/getDamageVsEntity (Lnet/minecraft/src/Entity;)I
+FD: ed/b net/minecraft/src/Item/itemRand
+FD: ed/c net/minecraft/src/Item/itemsList
+FD: ed/d net/minecraft/src/Item/shovelSteel
+FD: ed/e net/minecraft/src/Item/pickaxeSteel
+FD: ed/f net/minecraft/src/Item/axeSteel
+FD: ed/g net/minecraft/src/Item/flintAndSteel
+FD: ed/h net/minecraft/src/Item/appleRed
+FD: ed/i net/minecraft/src/Item/bow
+FD: ed/j net/minecraft/src/Item/arrow
+FD: ed/k net/minecraft/src/Item/coal
+FD: ed/l net/minecraft/src/Item/diamond
+FD: ed/m net/minecraft/src/Item/ingotIron
+FD: ed/n net/minecraft/src/Item/ingotGold
+FD: ed/o net/minecraft/src/Item/swordSteel
+FD: ed/p net/minecraft/src/Item/swordWood
+FD: ed/q net/minecraft/src/Item/shovelWood
+FD: ed/r net/minecraft/src/Item/pickaxeWood
+FD: ed/s net/minecraft/src/Item/axeWood
+FD: ed/t net/minecraft/src/Item/swordStone
+FD: ed/u net/minecraft/src/Item/shovelStone
+FD: ed/v net/minecraft/src/Item/pickaxeStone
+FD: ed/w net/minecraft/src/Item/axeStone
+FD: ed/x net/minecraft/src/Item/swordDiamond
+FD: ed/y net/minecraft/src/Item/shovelDiamond
+FD: ed/z net/minecraft/src/Item/pickaxeDiamond
+FD: ed/A net/minecraft/src/Item/axeDiamond
+FD: ed/B net/minecraft/src/Item/stick
+FD: ed/C net/minecraft/src/Item/bowlEmpty
+FD: ed/D net/minecraft/src/Item/bowlSoup
+FD: ed/E net/minecraft/src/Item/swordGold
+FD: ed/F net/minecraft/src/Item/shovelGold
+FD: ed/G net/minecraft/src/Item/pickaxeGold
+FD: ed/H net/minecraft/src/Item/axeGold
+FD: ed/I net/minecraft/src/Item/silk
+FD: ed/J net/minecraft/src/Item/feather
+FD: ed/K net/minecraft/src/Item/gunpowder
+FD: ed/L net/minecraft/src/Item/hoeWood
+FD: ed/M net/minecraft/src/Item/hoeStone
+FD: ed/N net/minecraft/src/Item/hoeSteel
+FD: ed/O net/minecraft/src/Item/hoeDiamond
+FD: ed/P net/minecraft/src/Item/hoeGold
+FD: ed/Q net/minecraft/src/Item/seeds
+FD: ed/R net/minecraft/src/Item/wheat
+FD: ed/S net/minecraft/src/Item/bread
+FD: ed/T net/minecraft/src/Item/helmetLeather
+FD: ed/U net/minecraft/src/Item/plateLeather
+FD: ed/V net/minecraft/src/Item/legsLeather
+FD: ed/W net/minecraft/src/Item/bootsLeather
+FD: ed/X net/minecraft/src/Item/helmetChain
+FD: ed/Y net/minecraft/src/Item/plateChain
+FD: ed/Z net/minecraft/src/Item/legsChain
+FD: ed/aa net/minecraft/src/Item/bootsChain
+FD: ed/ab net/minecraft/src/Item/helmetSteel
+FD: ed/ac net/minecraft/src/Item/plateSteel
+FD: ed/ad net/minecraft/src/Item/legsSteel
+FD: ed/ae net/minecraft/src/Item/bootsSteel
+FD: ed/af net/minecraft/src/Item/helmetDiamond
+FD: ed/ag net/minecraft/src/Item/plateDiamond
+FD: ed/ah net/minecraft/src/Item/legsDiamond
+FD: ed/ai net/minecraft/src/Item/bootsDiamond
+FD: ed/aj net/minecraft/src/Item/helmetGold
+FD: ed/ak net/minecraft/src/Item/plateGold
+FD: ed/al net/minecraft/src/Item/legsGold
+FD: ed/am net/minecraft/src/Item/bootsGold
+FD: ed/an net/minecraft/src/Item/flint
+FD: ed/ao net/minecraft/src/Item/porkRaw
+FD: ed/ap net/minecraft/src/Item/porkCooked
+FD: ed/aq net/minecraft/src/Item/painting
+FD: ed/ar net/minecraft/src/Item/appleGold
+FD: ed/as net/minecraft/src/Item/sign
+FD: ed/at net/minecraft/src/Item/doorWood
+FD: ed/au net/minecraft/src/Item/bucketEmpty
+FD: ed/av net/minecraft/src/Item/bucketWater
+FD: ed/aw net/minecraft/src/Item/bucketLava
+FD: ed/ax net/minecraft/src/Item/minecartEmpty
+FD: ed/ay net/minecraft/src/Item/saddle
+FD: ed/az net/minecraft/src/Item/doorSteel
+FD: ed/aA net/minecraft/src/Item/redstone
+FD: ed/aB net/minecraft/src/Item/snowball
+FD: ed/aC net/minecraft/src/Item/boat
+FD: ed/aD net/minecraft/src/Item/leather
+FD: ed/aE net/minecraft/src/Item/bucketMilk
+FD: ed/aF net/minecraft/src/Item/brick
+FD: ed/aG net/minecraft/src/Item/clay
+FD: ed/aH net/minecraft/src/Item/reed
+FD: ed/aI net/minecraft/src/Item/paper
+FD: ed/aJ net/minecraft/src/Item/book
+FD: ed/aK net/minecraft/src/Item/slimeBall
+FD: ed/aL net/minecraft/src/Item/minecartCrate
+FD: ed/aM net/minecraft/src/Item/minecartPowered
+FD: ed/aN net/minecraft/src/Item/egg
+FD: ed/aO net/minecraft/src/Item/compass
+FD: ed/aP net/minecraft/src/Item/fishingRod
+FD: ed/aQ net/minecraft/src/Item/pocketSundial
+FD: ed/aR net/minecraft/src/Item/lightStoneDust
+FD: ed/aS net/minecraft/src/Item/fishRaw
+FD: ed/aT net/minecraft/src/Item/fishCooked
+FD: ed/aU net/minecraft/src/Item/record13
+FD: ed/aV net/minecraft/src/Item/recordCat
+FD: ed/aW net/minecraft/src/Item/shiftedIndex
+FD: ed/aX net/minecraft/src/Item/maxStackSize
+FD: ed/aY net/minecraft/src/Item/maxDamage
+FD: ed/aZ net/minecraft/src/Item/iconIndex
+FD: ed/ba net/minecraft/src/Item/bFull3D
+FD: ed/a net/minecraft/src/Item/healAmount
+MD: ed/a (I)Led; net/minecraft/src/Item/setIconIndex (I)Lnet/minecraft/src/Item;
+MD: ed/a (II)Led; net/minecraft/src/Item/func_20010_a (II)Lnet/minecraft/src/Item;
+MD: ed/a (Lfy;)I net/minecraft/src/Item/getIconIndex (Lnet/minecraft/src/ItemStack;)I
+MD: ed/a (Lmm;)I net/minecraft/src/Item/getDamageVsEntity (Lnet/minecraft/src/Entity;)I
+MD: ed/a (Lfy;Leh;Ldd;IIII)Z net/minecraft/src/Item/onItemUse (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/EntityPlayer;Lnet/minecraft/src/World;IIII)Z
+MD: ed/a (Lfy;Lof;)F net/minecraft/src/Item/getStrVsBlock (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/Block;)F
+MD: ed/a (Lfy;Ldd;Leh;)Lfy; net/minecraft/src/Item/onItemRightClick (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/World;Lnet/minecraft/src/EntityPlayer;)Lnet/minecraft/src/ItemStack;
+MD: ed/d ()I net/minecraft/src/Item/getItemStackLimit ()I
+MD: ed/e ()I net/minecraft/src/Item/getMaxDamage ()I
+MD: ed/a (Lfy;Lhp;)V net/minecraft/src/Item/hitEntity (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/EntityLiving;)V
+MD: ed/b (Lfy;Lhp;)V net/minecraft/src/Item/func_4019_b (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/EntityLiving;)V
+MD: ed/a (Lfy;IIII)V net/minecraft/src/Item/hitBlock (Lnet/minecraft/src/ItemStack;IIII)V
+MD: ed/a (Lof;)Z net/minecraft/src/Item/canHarvestBlock (Lnet/minecraft/src/Block;)Z
+MD: ed/f ()Led; net/minecraft/src/Item/setFull3D ()Lnet/minecraft/src/Item;
+MD: ed/b ()Z net/minecraft/src/Item/isFull3D ()Z
+MD: ed/c ()Z net/minecraft/src/Item/shouldRotateAroundWhenRendering ()Z
+MD: ed/a (Ljava/lang/String;)Led; net/minecraft/src/Item/func_20011_a (Ljava/lang/String;)Lnet/minecraft/src/Item;
+MD: ed/a ()Ljava/lang/String; net/minecraft/src/Item/func_20009_a ()Ljava/lang/String;
+FD: oy/be net/minecraft/src/ItemArmor/damageReduceAmmountArray
+FD: oy/bf net/minecraft/src/ItemArmor/maxDamageArray
+FD: oy/a net/minecraft/src/ItemArmor/armorLevel
+FD: oy/bb net/minecraft/src/ItemArmor/armorType
+FD: oy/bc net/minecraft/src/ItemArmor/damageReduceAmmount
+FD: oy/bd net/minecraft/src/ItemArmor/renderIndex
+FD: be/a net/minecraft/src/ItemBlock/blockID
+FD: fy/a net/minecraft/src/ItemStack/stackSize
+FD: fy/b net/minecraft/src/ItemStack/animationsToGo
+FD: fy/c net/minecraft/src/ItemStack/itemID
+FD: fy/d net/minecraft/src/ItemStack/itemDamage
+MD: fy/b (Ljd;)V net/minecraft/src/ItemStack/readFromNBT (Lnet/minecraft/src/NBTTagCompound;)V
+MD: fy/a (Lhp;)V net/minecraft/src/ItemStack/hitEntity (Lnet/minecraft/src/EntityLiving;)V
+MD: fy/a (Leh;)V net/minecraft/src/ItemStack/func_1097_a (Lnet/minecraft/src/EntityPlayer;)V
+MD: fy/b (Lhp;)V net/minecraft/src/ItemStack/useItemOnEntity (Lnet/minecraft/src/EntityLiving;)V
+MD: fy/b (I)V net/minecraft/src/ItemStack/damageItem (I)V
+MD: fy/a (I)Lfy; net/minecraft/src/ItemStack/splitStack (I)Lnet/minecraft/src/ItemStack;
+MD: fy/a ()Led; net/minecraft/src/ItemStack/getItem ()Lnet/minecraft/src/Item;
+MD: fy/e ()Lfy; net/minecraft/src/ItemStack/copy ()Lnet/minecraft/src/ItemStack;
+MD: fy/b ()I net/minecraft/src/ItemStack/getIconIndex ()I
+MD: fy/c ()I net/minecraft/src/ItemStack/getMaxStackSize ()I
+MD: fy/d ()I net/minecraft/src/ItemStack/getMaxDamage ()I
+MD: fy/a (Leh;Ldd;IIII)Z net/minecraft/src/ItemStack/useItem (Lnet/minecraft/src/EntityPlayer;Lnet/minecraft/src/World;IIII)Z
+MD: fy/a (Lof;)F net/minecraft/src/ItemStack/getStrVsBlock (Lnet/minecraft/src/Block;)F
+MD: fy/a (Ldd;Leh;)Lfy; net/minecraft/src/ItemStack/useItemRightClick (Lnet/minecraft/src/World;Lnet/minecraft/src/EntityPlayer;)Lnet/minecraft/src/ItemStack;
+MD: fy/a (Ljd;)Ljd; net/minecraft/src/ItemStack/writeToNBT (Lnet/minecraft/src/NBTTagCompound;)Lnet/minecraft/src/NBTTagCompound;
+MD: fy/a (IIII)V net/minecraft/src/ItemStack/hitBlock (IIII)V
+MD: fy/a (Lmm;)I net/minecraft/src/ItemStack/getDamageVsEntity (Lnet/minecraft/src/Entity;)I
+MD: fy/b (Lof;)Z net/minecraft/src/ItemStack/canHarvestBlock (Lnet/minecraft/src/Block;)Z
+MD: fy/a (Lfy;)Z net/minecraft/src/ItemStack/func_20108_a (Lnet/minecraft/src/ItemStack;)Z
+MD: fy/a (Lfy;Lfy;)Z net/minecraft/src/ItemStack/func_20107_a (Lnet/minecraft/src/ItemStack;Lnet/minecraft/src/ItemStack;)Z
+MD: fy/f ()Ljava/lang/String; net/minecraft/src/ItemStack/func_20109_f ()Ljava/lang/String;
+FD: kv/a net/minecraft/src/ItemSword/weaponDamage
+FD: ce/bb net/minecraft/src/ItemTool/blocksEffectiveAgainst
+FD: ce/bc net/minecraft/src/ItemTool/efficiencyOnProperMaterial
+FD: ce/bd net/minecraft/src/ItemTool/damageVsEntity
+FD: ce/a net/minecraft/src/ItemTool/ingredientQuality
+FD: kt/a net/minecraft/src/KeyBinding/keyDescription
+FD: kt/b net/minecraft/src/KeyBinding/keyCode
+FD: hl/a net/minecraft/src/Material/air
+FD: hl/b net/minecraft/src/Material/ground
+FD: hl/c net/minecraft/src/Material/wood
+FD: hl/d net/minecraft/src/Material/rock
+FD: hl/e net/minecraft/src/Material/iron
+FD: hl/f net/minecraft/src/Material/water
+FD: hl/g net/minecraft/src/Material/lava
+FD: hl/h net/minecraft/src/Material/leaves
+FD: hl/i net/minecraft/src/Material/plants
+FD: hl/j net/minecraft/src/Material/sponge
+FD: hl/k net/minecraft/src/Material/cloth
+FD: hl/l net/minecraft/src/Material/fire
+FD: hl/m net/minecraft/src/Material/sand
+FD: hl/n net/minecraft/src/Material/circuits
+FD: hl/o net/minecraft/src/Material/glass
+FD: hl/p net/minecraft/src/Material/tnt
+FD: hl/q net/minecraft/src/Material/unused
+FD: hl/r net/minecraft/src/Material/ice
+FD: hl/s net/minecraft/src/Material/snow
+FD: hl/t net/minecraft/src/Material/builtSnow
+FD: hl/u net/minecraft/src/Material/cactus
+FD: hl/v net/minecraft/src/Material/clay
+FD: hl/w net/minecraft/src/Material/pumpkin
+FD: hl/x net/minecraft/src/Material/portal
+FD: hl/y net/minecraft/src/Material/canBurn
+MD: hl/d ()Z net/minecraft/src/Material/getIsLiquid ()Z
+MD: hl/a ()Z net/minecraft/src/Material/func_878_a ()Z
+MD: hl/b ()Z net/minecraft/src/Material/getCanBlockGrass ()Z
+MD: hl/c ()Z net/minecraft/src/Material/getIsSolid ()Z
+MD: hl/e ()Z net/minecraft/src/Material/getBurning ()Z
+MD: hl/f ()Lhl; net/minecraft/src/Material/setBurning ()Lnet/minecraft/src/Material;
+FD: fl/a net/minecraft/src/NBTBase/key
+MD: fl/a (Ljava/io/DataOutput;)V net/minecraft/src/NBTBase/writeTagContents (Ljava/io/DataOutput;)V
+MD: fl/a (Ljava/io/DataInput;)V net/minecraft/src/NBTBase/readTagContents (Ljava/io/DataInput;)V
+MD: fl/a ()B net/minecraft/src/NBTBase/getType ()B
+MD: fl/b ()Ljava/lang/String; net/minecraft/src/NBTBase/getKey ()Ljava/lang/String;
+MD: fl/a (Ljava/lang/String;)Lfl; net/minecraft/src/NBTBase/setKey (Ljava/lang/String;)Lnet/minecraft/src/NBTBase;
+MD: fl/b (Ljava/io/DataInput;)Lfl; net/minecraft/src/NBTBase/readTag (Ljava/io/DataInput;)Lnet/minecraft/src/NBTBase;
+MD: fl/a (Lfl;Ljava/io/DataOutput;)V net/minecraft/src/NBTBase/writeTag (Lnet/minecraft/src/NBTBase;Ljava/io/DataOutput;)V
+MD: fl/a (B)Lfl; net/minecraft/src/NBTBase/createTagOfType (B)Lnet/minecraft/src/NBTBase;
+MD: fl/b (B)Ljava/lang/String; net/minecraft/src/NBTBase/getTagName (B)Ljava/lang/String;
+FD: jd/a net/minecraft/src/NBTTagCompound/tagMap
+MD: jd/a (Ljava/lang/String;Lfl;)V net/minecraft/src/NBTTagCompound/setTag (Ljava/lang/String;Lnet/minecraft/src/NBTBase;)V
+MD: jd/a (Ljava/lang/String;Ljd;)V net/minecraft/src/NBTTagCompound/setCompoundTag (Ljava/lang/String;Lnet/minecraft/src/NBTTagCompound;)V
+MD: jd/a (Ljava/lang/String;B)V net/minecraft/src/NBTTagCompound/setByte (Ljava/lang/String;B)V
+MD: jd/a (Ljava/lang/String;S)V net/minecraft/src/NBTTagCompound/setShort (Ljava/lang/String;S)V
+MD: jd/a (Ljava/lang/String;I)V net/minecraft/src/NBTTagCompound/setInteger (Ljava/lang/String;I)V
+MD: jd/a (Ljava/lang/String;J)V net/minecraft/src/NBTTagCompound/setLong (Ljava/lang/String;J)V
+MD: jd/a (Ljava/lang/String;F)V net/minecraft/src/NBTTagCompound/setFloat (Ljava/lang/String;F)V
+MD: jd/a (Ljava/lang/String;D)V net/minecraft/src/NBTTagCompound/setDouble (Ljava/lang/String;D)V
+MD: jd/a (Ljava/lang/String;Ljava/lang/String;)V net/minecraft/src/NBTTagCompound/setString (Ljava/lang/String;Ljava/lang/String;)V
+MD: jd/a (Ljava/lang/String;[B)V net/minecraft/src/NBTTagCompound/setByteArray (Ljava/lang/String;[B)V
+MD: jd/a (Ljava/lang/String;Z)V net/minecraft/src/NBTTagCompound/setBoolean (Ljava/lang/String;Z)V
+MD: jd/b (Ljava/lang/String;)Z net/minecraft/src/NBTTagCompound/hasKey (Ljava/lang/String;)Z
+MD: jd/m (Ljava/lang/String;)Z net/minecraft/src/NBTTagCompound/getBoolean (Ljava/lang/String;)Z
+MD: jd/c (Ljava/lang/String;)B net/minecraft/src/NBTTagCompound/getByte (Ljava/lang/String;)B
+MD: jd/d (Ljava/lang/String;)S net/minecraft/src/NBTTagCompound/getShort (Ljava/lang/String;)S
+MD: jd/e (Ljava/lang/String;)I net/minecraft/src/NBTTagCompound/getInteger (Ljava/lang/String;)I
+MD: jd/f (Ljava/lang/String;)J net/minecraft/src/NBTTagCompound/getLong (Ljava/lang/String;)J
+MD: jd/g (Ljava/lang/String;)F net/minecraft/src/NBTTagCompound/getFloat (Ljava/lang/String;)F
+MD: jd/h (Ljava/lang/String;)D net/minecraft/src/NBTTagCompound/getDouble (Ljava/lang/String;)D
+MD: jd/i (Ljava/lang/String;)Ljava/lang/String; net/minecraft/src/NBTTagCompound/getString (Ljava/lang/String;)Ljava/lang/String;
+MD: jd/j (Ljava/lang/String;)[B net/minecraft/src/NBTTagCompound/getByteArray (Ljava/lang/String;)[B
+MD: jd/k (Ljava/lang/String;)Ljd; net/minecraft/src/NBTTagCompound/getCompoundTag (Ljava/lang/String;)Lnet/minecraft/src/NBTTagCompound;
+MD: jd/l (Ljava/lang/String;)Lmo; net/minecraft/src/NBTTagCompound/getTagList (Ljava/lang/String;)Lnet/minecraft/src/NBTTagList;
+FD: mo/a net/minecraft/src/NBTTagList/tagList
+FD: mo/b net/minecraft/src/NBTTagList/tagType
+MD: mo/a (Lfl;)V net/minecraft/src/NBTTagList/setTag (Lnet/minecraft/src/NBTBase;)V
+MD: mo/a (I)Lfl; net/minecraft/src/NBTTagList/tagAt (I)Lnet/minecraft/src/NBTBase;
+MD: mo/c ()I net/minecraft/src/NBTTagList/tagCount ()I
+FD: pq/a net/minecraft/src/NBTTagString/stringValue
+FD: at/b net/minecraft/src/Render/renderManager
+FD: at/a net/minecraft/src/Render/unusedModelBiped
+FD: at/e net/minecraft/src/Render/unusedRenderBlocks
+FD: at/c net/minecraft/src/Render/shadowSize
+FD: at/d net/minecraft/src/Render/field_194_c
+MD: at/a (Lmm;DDDFF)V net/minecraft/src/Render/doRender (Lnet/minecraft/src/Entity;DDDFF)V
+MD: at/c (Lmm;DDDFF)V net/minecraft/src/Render/renderShadow (Lnet/minecraft/src/Entity;DDDFF)V
+MD: at/b (Lmm;DDDFF)V net/minecraft/src/Render/doRenderShadowAndFire (Lnet/minecraft/src/Entity;DDDFF)V
+MD: at/a (Ljava/lang/String;)V net/minecraft/src/Render/loadTexture (Ljava/lang/String;)V
+MD: at/a (Ljava/lang/String;Ljava/lang/String;)Z net/minecraft/src/Render/func_140_a (Ljava/lang/String;Ljava/lang/String;)Z
+MD: at/a (Lmm;DDDF)V net/minecraft/src/Render/renderEntityOnFire (Lnet/minecraft/src/Entity;DDDF)V
+MD: at/b ()Ldd; net/minecraft/src/Render/getWorldFromRenderManager ()Lnet/minecraft/src/World;
+MD: at/a ()Lmi; net/minecraft/src/Render/getFontRendererFromRenderManager ()Lnet/minecraft/src/FontRenderer;
+MD: at/a (Lof;DDDIIIFFDDD)V net/minecraft/src/Render/renderShadowOnBlock (Lnet/minecraft/src/Block;DDDIIIFFDDD)V
+MD: at/a (Lct;DDD)V net/minecraft/src/Render/renderOffsetAABB (Lnet/minecraft/src/AxisAlignedBB;DDD)V
+MD: at/a (Lct;)V net/minecraft/src/Render/renderAABB (Lnet/minecraft/src/AxisAlignedBB;)V
+MD: at/a (Lnd;)V net/minecraft/src/Render/setRenderManager (Lnet/minecraft/src/RenderManager;)V
+FD: bm/a net/minecraft/src/RenderBlocks/blockAccess
+FD: bm/b net/minecraft/src/RenderBlocks/overrideBlockTexture
+FD: bm/c net/minecraft/src/RenderBlocks/flipTexture
+FD: bm/d net/minecraft/src/RenderBlocks/renderAllFaces
+MD: bm/a (Lof;)V net/minecraft/src/RenderBlocks/func_1227_a (Lnet/minecraft/src/Block;)V
+MD: bm/a (Lof;IIII)V net/minecraft/src/RenderBlocks/renderBlockUsingTexture (Lnet/minecraft/src/Block;IIII)V
+MD: bm/a (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockByRenderType (Lnet/minecraft/src/Block;III)Z
+MD: bm/b (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockTorch (Lnet/minecraft/src/Block;III)Z
+MD: bm/c (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockLever (Lnet/minecraft/src/Block;III)Z
+MD: bm/d (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockFire (Lnet/minecraft/src/Block;III)Z
+MD: bm/e (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockRedstoneWire (Lnet/minecraft/src/Block;III)Z
+MD: bm/f (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockMinecartTrack (Lnet/minecraft/src/Block;III)Z
+MD: bm/g (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockLadder (Lnet/minecraft/src/Block;III)Z
+MD: bm/h (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockReed (Lnet/minecraft/src/Block;III)Z
+MD: bm/i (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockCrops (Lnet/minecraft/src/Block;III)Z
+MD: bm/j (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockFluids (Lnet/minecraft/src/Block;III)Z
+MD: bm/k (Lof;III)Z net/minecraft/src/RenderBlocks/renderStandardBlock (Lnet/minecraft/src/Block;III)Z
+MD: bm/l (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockCactus (Lnet/minecraft/src/Block;III)Z
+MD: bm/m (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockFence (Lnet/minecraft/src/Block;III)Z
+MD: bm/n (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockStairs (Lnet/minecraft/src/Block;III)Z
+MD: bm/o (Lof;III)Z net/minecraft/src/RenderBlocks/renderBlockDoor (Lnet/minecraft/src/Block;III)Z
+MD: bm/a (Lof;DDDDD)V net/minecraft/src/RenderBlocks/renderTorchAtAngle (Lnet/minecraft/src/Block;DDDDD)V
+MD: bm/a (Lof;IDDD)V net/minecraft/src/RenderBlocks/func_1239_a (Lnet/minecraft/src/Block;IDDD)V
+MD: bm/b (Lof;IDDD)V net/minecraft/src/RenderBlocks/func_1245_b (Lnet/minecraft/src/Block;IDDD)V
+MD: bm/a (IIILhl;)F net/minecraft/src/RenderBlocks/func_1224_a (IIILnet/minecraft/src/Material;)F
+MD: bm/a (Lof;Ldd;III)V net/minecraft/src/RenderBlocks/func_1243_a (Lnet/minecraft/src/Block;Lnet/minecraft/src/World;III)V
+MD: bm/a (Lof;IIIFFF)Z net/minecraft/src/RenderBlocks/renderStandardBlockWithColorMultiplier (Lnet/minecraft/src/Block;IIIFFF)Z
+MD: bm/b (Lof;IIIFFF)Z net/minecraft/src/RenderBlocks/func_1230_b (Lnet/minecraft/src/Block;IIIFFF)Z
+MD: bm/a (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderBottomFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/b (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderTopFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/c (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderEastFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/d (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderWestFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/e (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderNorthFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/f (Lof;DDDI)V net/minecraft/src/RenderBlocks/renderSouthFace (Lnet/minecraft/src/Block;DDDI)V
+MD: bm/a (Lof;F)V net/minecraft/src/RenderBlocks/func_1238_a (Lnet/minecraft/src/Block;F)V
+MD: bm/a (I)Z net/minecraft/src/RenderBlocks/func_1219_a (I)Z
+FD: gd/a net/minecraft/src/RenderEngine/useMipmaps
+FD: gd/i net/minecraft/src/RenderEngine/clampTexture
+FD: gd/j net/minecraft/src/RenderEngine/blurTexture
+FD: gd/b net/minecraft/src/RenderEngine/textureMap
+FD: gd/c net/minecraft/src/RenderEngine/textureNameToImageMap
+FD: gd/d net/minecraft/src/RenderEngine/singleIntBuffer
+FD: gd/e net/minecraft/src/RenderEngine/imageData
+FD: gd/f net/minecraft/src/RenderEngine/field_1604_f
+FD: gd/g net/minecraft/src/RenderEngine/urlToImageDataMap
+FD: gd/h net/minecraft/src/RenderEngine/options
+FD: gd/k net/minecraft/src/RenderEngine/field_6527_k
+MD: gd/a (Ljava/lang/String;)I net/minecraft/src/RenderEngine/getTexture (Ljava/lang/String;)I
+MD: gd/b (Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage; net/minecraft/src/RenderEngine/unwrapImageByColumns (Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;
+MD: gd/a (Ljava/awt/image/BufferedImage;)I net/minecraft/src/RenderEngine/allocateAndSetupTexture (Ljava/awt/image/BufferedImage;)I
+MD: gd/a (Ljava/awt/image/BufferedImage;I)V net/minecraft/src/RenderEngine/setupTexture (Ljava/awt/image/BufferedImage;I)V
+MD: gd/a (I)V net/minecraft/src/RenderEngine/deleteTexture (I)V
+MD: gd/b (I)V net/minecraft/src/RenderEngine/bindTexture (I)V
+MD: gd/a (Ljava/lang/String;Ljava/lang/String;)I net/minecraft/src/RenderEngine/getTextureForDownloadableImage (Ljava/lang/String;Ljava/lang/String;)I
+MD: gd/a (Ljava/lang/String;Lir;)Lcq; net/minecraft/src/RenderEngine/obtainImageData (Ljava/lang/String;Lnet/minecraft/src/ImageBuffer;)Lnet/minecraft/src/ThreadDownloadImageData;
+MD: gd/b (Ljava/lang/String;)V net/minecraft/src/RenderEngine/releaseImageData (Ljava/lang/String;)V
+MD: gd/a (Lae;)V net/minecraft/src/RenderEngine/registerTextureFX (Lnet/minecraft/src/TextureFX;)V
+MD: gd/a ()V net/minecraft/src/RenderEngine/func_1067_a ()V
+MD: gd/b ()V net/minecraft/src/RenderEngine/refreshTextures ()V
+MD: gd/a (II)I net/minecraft/src/RenderEngine/averageColor (II)I
+MD: gd/b (II)I net/minecraft/src/RenderEngine/weightedAverageColor (II)I
+MD: gd/a (Ljava/io/InputStream;)Ljava/awt/image/BufferedImage; net/minecraft/src/RenderEngine/readTextureImage (Ljava/io/InputStream;)Ljava/awt/image/BufferedImage;
+FD: ag/a net/minecraft/src/RenderItem/renderBlocks
+FD: ag/e net/minecraft/src/RenderItem/random
+MD: ag/a (Lmi;Lgd;Lfy;II)V net/minecraft/src/RenderItem/renderItemIntoGUI (Lnet/minecraft/src/FontRenderer;Lnet/minecraft/src/RenderEngine;Lnet/minecraft/src/ItemStack;II)V
+MD: ag/b (Lmi;Lgd;Lfy;II)V net/minecraft/src/RenderItem/renderItemOverlayIntoGUI (Lnet/minecraft/src/FontRenderer;Lnet/minecraft/src/RenderEngine;Lnet/minecraft/src/ItemStack;II)V
+MD: ag/a (Ljf;IIIII)V net/minecraft/src/RenderItem/renderQuad (Lnet/minecraft/src/Tessellator;IIIII)V
+MD: ag/a (IIIIII)V net/minecraft/src/RenderItem/renderTexturedQuad (IIIIII)V
+FD: lb/b net/minecraft/src/ScaledResolution/scaledWidth
+FD: lb/c net/minecraft/src/ScaledResolution/scaledHeight
+FD: lb/a net/minecraft/src/ScaledResolution/scaleFactor
+MD: lb/a ()I net/minecraft/src/ScaledResolution/getScaledWidth ()I
+MD: lb/b ()I net/minecraft/src/ScaledResolution/getScaledHeight ()I
+FD: l/a net/minecraft/src/StringTranslate/field_20165_a
+FD: l/b net/minecraft/src/StringTranslate/field_20164_b
+MD: l/a ()Ll; net/minecraft/src/StringTranslate/func_20162_a ()Lnet/minecraft/src/StringTranslate;
+MD: l/a (Ljava/lang/String;)Ljava/lang/String; net/minecraft/src/StringTranslate/func_20163_a (Ljava/lang/String;)Ljava/lang/String;
+MD: l/b (Ljava/lang/String;)Ljava/lang/String; net/minecraft/src/StringTranslate/func_20161_b (Ljava/lang/String;)Ljava/lang/String;
+MD: l/a (Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String; net/minecraft/src/StringTranslate/func_20160_a (Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+FD: jf/b net/minecraft/src/Tessellator/convertQuadsToTriangles
+FD: jf/c net/minecraft/src/Tessellator/tryVBO
+FD: jf/l net/minecraft/src/Tessellator/hasColor
+FD: jf/m net/minecraft/src/Tessellator/hasTexture
+FD: jf/n net/minecraft/src/Tessellator/hasNormals
+FD: jf/q net/minecraft/src/Tessellator/isColorDisabled
+FD: jf/w net/minecraft/src/Tessellator/isDrawing
+FD: jf/x net/minecraft/src/Tessellator/useVBO
+FD: jf/d net/minecraft/src/Tessellator/byteBuffer
+FD: jf/e net/minecraft/src/Tessellator/intBuffer
+FD: jf/y net/minecraft/src/Tessellator/vertexBuffers
+FD: jf/f net/minecraft/src/Tessellator/floatBuffer
+FD: jf/g net/minecraft/src/Tessellator/rawBuffer
+FD: jf/h net/minecraft/src/Tessellator/vertexCount
+FD: jf/k net/minecraft/src/Tessellator/color
+FD: jf/o net/minecraft/src/Tessellator/rawBufferIndex
+FD: jf/p net/minecraft/src/Tessellator/addedVertices
+FD: jf/r net/minecraft/src/Tessellator/drawMode
+FD: jf/v net/minecraft/src/Tessellator/normal
+FD: jf/z net/minecraft/src/Tessellator/vboIndex
+FD: jf/A net/minecraft/src/Tessellator/vboCount
+FD: jf/B net/minecraft/src/Tessellator/bufferSize
+FD: jf/i net/minecraft/src/Tessellator/textureU
+FD: jf/j net/minecraft/src/Tessellator/textureV
+FD: jf/s net/minecraft/src/Tessellator/xOffset
+FD: jf/t net/minecraft/src/Tessellator/yOffset
+FD: jf/u net/minecraft/src/Tessellator/zOffset
+FD: jf/a net/minecraft/src/Tessellator/instance
+MD: jf/a (I)V net/minecraft/src/Tessellator/startDrawing (I)V
+MD: jf/b (I)V net/minecraft/src/Tessellator/setColorOpaque_I (I)V
+MD: jf/a ()V net/minecraft/src/Tessellator/draw ()V
+MD: jf/d ()V net/minecraft/src/Tessellator/reset ()V
+MD: jf/b ()V net/minecraft/src/Tessellator/startDrawingQuads ()V
+MD: jf/c ()V net/minecraft/src/Tessellator/disableColor ()V
+MD: jf/a (DD)V net/minecraft/src/Tessellator/setTextureUV (DD)V
+MD: jf/a (FFF)V net/minecraft/src/Tessellator/setColorOpaque_F (FFF)V
+MD: jf/b (FFF)V net/minecraft/src/Tessellator/setNormal (FFF)V
+MD: jf/c (FFF)V net/minecraft/src/Tessellator/setTranslationF (FFF)V
+MD: jf/a (FFFF)V net/minecraft/src/Tessellator/setColorRGBA_F (FFFF)V
+MD: jf/a (III)V net/minecraft/src/Tessellator/setColorOpaque (III)V
+MD: jf/a (IIII)V net/minecraft/src/Tessellator/setColorRGBA (IIII)V
+MD: jf/a (DDDDD)V net/minecraft/src/Tessellator/addVertexWithUV (DDDDD)V
+MD: jf/a (DDD)V net/minecraft/src/Tessellator/addVertex (DDD)V
+MD: jf/b (DDD)V net/minecraft/src/Tessellator/setTranslationD (DDD)V
+MD: jf/a (II)V net/minecraft/src/Tessellator/setColorRGBA_I (II)V
+FD: dd/a net/minecraft/src/World/field_4214_a
+FD: dd/i net/minecraft/src/World/field_1043_h
+FD: dd/p net/minecraft/src/World/field_1033_r
+FD: dd/x net/minecraft/src/World/field_9430_x
+FD: dd/z net/minecraft/src/World/multiplayerWorld
+FD: dd/A net/minecraft/src/World/field_1051_z
+FD: dd/b net/minecraft/src/World/loadedEntityList
+FD: dd/B net/minecraft/src/World/field_1024_A
+FD: dd/c net/minecraft/src/World/loadedTileEntityList
+FD: dd/d net/minecraft/src/World/playerEntities
+FD: dd/r net/minecraft/src/World/worldAccesses
+FD: dd/M net/minecraft/src/World/field_1012_M
+FD: dd/C net/minecraft/src/World/scheduledTickTreeSet
+FD: dd/D net/minecraft/src/World/scheduledTickSet
+FD: dd/K net/minecraft/src/World/field_9427_K
+FD: dd/e net/minecraft/src/World/worldTime
+FD: dd/E net/minecraft/src/World/field_1019_F
+FD: dd/F net/minecraft/src/World/field_1054_E
+FD: dd/u net/minecraft/src/World/randomSeed
+FD: dd/v net/minecraft/src/World/sizeOnDisk
+FD: dd/f net/minecraft/src/World/skylightSubtracted
+FD: dd/g net/minecraft/src/World/field_9437_g
+FD: dd/h net/minecraft/src/World/field_9436_h
+FD: dd/j net/minecraft/src/World/autosavePeriod
+FD: dd/k net/minecraft/src/World/difficultySetting
+FD: dd/m net/minecraft/src/World/spawnX
+FD: dd/n net/minecraft/src/World/spawnY
+FD: dd/o net/minecraft/src/World/spawnZ
+FD: dd/J net/minecraft/src/World/field_4204_J
+FD: dd/y net/minecraft/src/World/field_9429_y
+FD: dd/L net/minecraft/src/World/field_9426_L
+FD: dd/l net/minecraft/src/World/rand
+FD: dd/q net/minecraft/src/World/worldProvider
+FD: dd/G net/minecraft/src/World/chunkProvider
+FD: dd/H net/minecraft/src/World/nbtCompoundPlayer
+FD: dd/s net/minecraft/src/World/field_9433_s
+FD: dd/t net/minecraft/src/World/field_9432_t
+FD: dd/w net/minecraft/src/World/field_9431_w
+FD: dd/I net/minecraft/src/World/field_9428_I
+MD: dd/a (Ljava/io/File;Ljava/lang/String;)Ljd; net/minecraft/src/World/func_629_a (Ljava/io/File;Ljava/lang/String;)Lnet/minecraft/src/NBTTagCompound;
+MD: dd/b (Ljava/io/File;Ljava/lang/String;)V net/minecraft/src/World/deleteWorld (Ljava/io/File;Ljava/lang/String;)V
+MD: dd/a ([Ljava/io/File;)V net/minecraft/src/World/deleteFiles ([Ljava/io/File;)V
+MD: dd/a (Ljava/io/File;)Lbf; net/minecraft/src/World/func_4081_a (Ljava/io/File;)Lnet/minecraft/src/IChunkProvider;
+MD: dd/b ()V net/minecraft/src/World/func_4076_b ()V
+MD: dd/c ()V net/minecraft/src/World/func_6464_c ()V
+MD: dd/p ()V net/minecraft/src/World/saveLevel ()V
+MD: dd/e ()V net/minecraft/src/World/func_633_c ()V
+MD: dd/h ()V net/minecraft/src/World/calculateInitialSkylight ()V
+MD: dd/i ()V net/minecraft/src/World/tick ()V
+MD: dd/j ()V net/minecraft/src/World/func_4080_j ()V
+MD: dd/l ()V net/minecraft/src/World/func_656_j ()V
+MD: dd/m ()V net/minecraft/src/World/sendQuittingDisconnectingPacket ()V
+MD: dd/n ()V net/minecraft/src/World/func_663_l ()V
+MD: dd/o ()V net/minecraft/src/World/func_9424_o ()V
+MD: dd/a (II)I net/minecraft/src/World/func_614_g (II)I
+MD: dd/d (II)I net/minecraft/src/World/getHeightValue (II)I
+MD: dd/e (II)I net/minecraft/src/World/findTopSolidBlock (II)I
+MD: dd/f (II)I net/minecraft/src/World/func_696_e (II)I
+MD: dd/a (Leh;)V net/minecraft/src/World/func_608_a (Lnet/minecraft/src/EntityPlayer;)V
+MD: dd/b (Lmm;)V net/minecraft/src/World/obtainEntitySkin (Lnet/minecraft/src/Entity;)V
+MD: dd/c (Lmm;)V net/minecraft/src/World/releaseEntitySkin (Lnet/minecraft/src/Entity;)V
+MD: dd/d (Lmm;)V net/minecraft/src/World/setEntityDead (Lnet/minecraft/src/Entity;)V
+MD: dd/a (Lkj;)V net/minecraft/src/World/addWorldAccess (Lnet/minecraft/src/IWorldAccess;)V
+MD: dd/b (Lkj;)V net/minecraft/src/World/removeWorldAccess (Lnet/minecraft/src/IWorldAccess;)V
+MD: dd/e (Lmm;)V net/minecraft/src/World/updateEntity (Lnet/minecraft/src/Entity;)V
+MD: dd/a (Lqj;)V net/minecraft/src/World/func_651_a (Lnet/minecraft/src/IProgressUpdate;)V
+MD: dd/f (Lmm;)V net/minecraft/src/World/func_705_f (Lnet/minecraft/src/Entity;)V
+MD: dd/a (ZLqj;)V net/minecraft/src/World/saveWorld (ZLnet/minecraft/src/IProgressUpdate;)V
+MD: dd/a (I)Z net/minecraft/src/World/func_650_a (I)Z
+MD: dd/k (III)I net/minecraft/src/World/getBlockLightValue (III)I
+MD: dd/d (III)Z net/minecraft/src/World/func_20084_d (III)Z
+MD: dd/h (III)Z net/minecraft/src/World/blockExists (III)Z
+MD: dd/j (III)Z net/minecraft/src/World/canBlockSeeTheSky (III)Z
+MD: dd/l (III)Z net/minecraft/src/World/canExistingBlockSeeTheSky (III)Z
+MD: dd/o (III)Z net/minecraft/src/World/isBlockGettingPowered (III)Z
+MD: dd/p (III)Z net/minecraft/src/World/isBlockIndirectlyGettingPowered (III)Z
+MD: dd/a (IIIIII)Z net/minecraft/src/World/checkChunksExist (IIIIII)Z
+MD: dd/g (II)Z net/minecraft/src/World/chunkExists (II)Z
+MD: dd/b (II)Lhk; net/minecraft/src/World/getChunkFromBlockCoords (II)Lnet/minecraft/src/Chunk;
+MD: dd/c (II)Lhk; net/minecraft/src/World/getChunkFromChunkCoords (II)Lnet/minecraft/src/Chunk;
+MD: dd/a (IIIII)Z net/minecraft/src/World/setBlockAndMetadata (IIIII)Z
+MD: dd/b (IIIII)Z net/minecraft/src/World/setBlockAndMetadataWithNotify (IIIII)Z
+MD: dd/a (IIII)Z net/minecraft/src/World/setBlock (IIII)Z
+MD: dd/c (IIII)Z net/minecraft/src/World/setBlockMetadata (IIII)Z
+MD: dd/d (IIII)Z net/minecraft/src/World/setBlockWithNotify (IIII)Z
+MD: dd/j (IIII)Z net/minecraft/src/World/isBlockProvidingPowerTo (IIII)Z
+MD: dd/k (IIII)Z net/minecraft/src/World/isBlockIndirectlyProvidingPowerTo (IIII)Z
+MD: dd/b (IIII)V net/minecraft/src/World/setBlockMetadataWithNotify (IIII)V
+MD: dd/e (IIII)V net/minecraft/src/World/notifyBlockChange (IIII)V
+MD: dd/f (IIII)V net/minecraft/src/World/func_680_f (IIII)V
+MD: dd/g (IIII)V net/minecraft/src/World/notifyBlocksOfNeighborChange (IIII)V
+MD: dd/l (IIII)V net/minecraft/src/World/notifyBlockOfNeighborChange (IIII)V
+MD: dd/h (IIII)V net/minecraft/src/World/scheduleBlockUpdate (IIII)V
+MD: dd/i (IIII)V net/minecraft/src/World/onBlockHit (IIII)V
+MD: dd/i (III)V net/minecraft/src/World/markBlockNeedsUpdate (III)V
+MD: dd/m (III)V net/minecraft/src/World/removeBlockTileEntity (III)V
+MD: dd/n (III)V net/minecraft/src/World/randomDisplayUpdates (III)V
+MD: dd/b (IIIIII)V net/minecraft/src/World/func_701_b (IIIIII)V
+MD: dd/a (IIIZ)I net/minecraft/src/World/getBlockLightValue_do (IIIZ)I
+MD: dd/a (Lcl;IIII)V net/minecraft/src/World/neighborLightPropagationChanged (Lnet/minecraft/src/EnumSkyBlock;IIII)V
+MD: dd/b (Lcl;IIII)V net/minecraft/src/World/setLightValue (Lnet/minecraft/src/EnumSkyBlock;IIII)V
+MD: dd/a (Lcl;III)I net/minecraft/src/World/getSavedLightValue (Lnet/minecraft/src/EnumSkyBlock;III)I
+MD: dd/d ()Z net/minecraft/src/World/isDaytime ()Z
+MD: dd/g ()Z net/minecraft/src/World/func_6465_g ()Z
+MD: dd/a (Lar;Lar;)Lom; net/minecraft/src/World/rayTraceBlocks (Lnet/minecraft/src/Vec3D;Lnet/minecraft/src/Vec3D;)Lnet/minecraft/src/MovingObjectPosition;
+MD: dd/a (Lar;Lar;Z)Lom; net/minecraft/src/World/rayTraceBlocks_do (Lnet/minecraft/src/Vec3D;Lnet/minecraft/src/Vec3D;Z)Lnet/minecraft/src/MovingObjectPosition;
+MD: dd/a (Lmm;Ljava/lang/String;FF)V net/minecraft/src/World/playSoundAtEntity (Lnet/minecraft/src/Entity;Ljava/lang/String;FF)V
+MD: dd/a (DDDLjava/lang/String;FF)V net/minecraft/src/World/playSoundEffect (DDDLjava/lang/String;FF)V
+MD: dd/a (Ljava/lang/String;III)V net/minecraft/src/World/playRecord (Ljava/lang/String;III)V
+MD: dd/a (Ljava/lang/String;DDDDDD)V net/minecraft/src/World/spawnParticle (Ljava/lang/String;DDDDDD)V
+MD: dd/a (Lmm;)Z net/minecraft/src/World/entityJoinedWorld (Lnet/minecraft/src/Entity;)Z
+MD: dd/a (Lct;)Z net/minecraft/src/World/checkIfAABBIsClear (Lnet/minecraft/src/AxisAlignedBB;)Z
+MD: dd/b (Lct;)Z net/minecraft/src/World/getIsAnyLiquid (Lnet/minecraft/src/AxisAlignedBB;)Z
+MD: dd/c (Lct;)Z net/minecraft/src/World/isBoundingBoxBurning (Lnet/minecraft/src/AxisAlignedBB;)Z
+MD: dd/a (Lmm;Lct;)Ljava/util/List; net/minecraft/src/World/getCollidingBoundingBoxes (Lnet/minecraft/src/Entity;Lnet/minecraft/src/AxisAlignedBB;)Ljava/util/List;
+MD: dd/b (Lmm;Lct;)Ljava/util/List; net/minecraft/src/World/getEntitiesWithinAABBExcludingEntity (Lnet/minecraft/src/Entity;Lnet/minecraft/src/AxisAlignedBB;)Ljava/util/List;
+MD: dd/a (F)I net/minecraft/src/World/calculateSkylightSubtracted (F)I
+MD: dd/a (Lmm;F)Lar; net/minecraft/src/World/func_4079_a (Lnet/minecraft/src/Entity;F)Lnet/minecraft/src/Vec3D;
+MD: dd/b (F)F net/minecraft/src/World/getCelestialAngle (F)F
+MD: dd/e (F)F net/minecraft/src/World/func_679_f (F)F
+MD: dd/c (F)Lar; net/minecraft/src/World/func_628_d (F)Lnet/minecraft/src/Vec3D;
+MD: dd/d (F)Lar; net/minecraft/src/World/func_4082_d (F)Lnet/minecraft/src/Vec3D;
+MD: dd/a (Lmm;Z)V net/minecraft/src/World/updateEntityWithOptionalForce (Lnet/minecraft/src/Entity;Z)V
+MD: dd/a (Lct;Lhl;Lmm;)Z net/minecraft/src/World/func_682_a (Lnet/minecraft/src/AxisAlignedBB;Lnet/minecraft/src/Material;Lnet/minecraft/src/Entity;)Z
+MD: dd/a (Lct;Lhl;)Z net/minecraft/src/World/isMaterialInBB (Lnet/minecraft/src/AxisAlignedBB;Lnet/minecraft/src/Material;)Z
+MD: dd/b (Lct;Lhl;)Z net/minecraft/src/World/func_707_b (Lnet/minecraft/src/AxisAlignedBB;Lnet/minecraft/src/Material;)Z
+MD: dd/a (Lmm;DDDF)Llh; net/minecraft/src/World/createExplosion (Lnet/minecraft/src/Entity;DDDF)Lnet/minecraft/src/Explosion;
+MD: dd/a (Lmm;DDDFZ)Llh; net/minecraft/src/World/func_12244_a (Lnet/minecraft/src/Entity;DDDFZ)Lnet/minecraft/src/Explosion;
+MD: dd/a (Lar;Lct;)F net/minecraft/src/World/func_675_a (Lnet/minecraft/src/Vec3D;Lnet/minecraft/src/AxisAlignedBB;)F
+MD: dd/a (Ljava/lang/Class;)Lmm; net/minecraft/src/World/func_4085_a (Ljava/lang/Class;)Lnet/minecraft/src/Entity;
+MD: dd/f ()Ljava/lang/String; net/minecraft/src/World/func_687_d ()Ljava/lang/String;
+MD: dd/a (IIILjw;)V net/minecraft/src/World/setBlockTileEntity (IIILnet/minecraft/src/TileEntity;)V
+MD: dd/b (IIILjw;)V net/minecraft/src/World/func_698_b (IIILnet/minecraft/src/TileEntity;)V
+MD: dd/a (Lcl;IIIIII)V net/minecraft/src/World/func_616_a (Lnet/minecraft/src/EnumSkyBlock;IIIIII)V
+MD: dd/a (Lcl;IIIIIIZ)V net/minecraft/src/World/func_627_a (Lnet/minecraft/src/EnumSkyBlock;IIIIIIZ)V
+MD: dd/a (Z)Z net/minecraft/src/World/TickUpdates (Z)Z
+MD: dd/a (Ljava/lang/Class;Lct;)Ljava/util/List; net/minecraft/src/World/getEntitiesWithinAABB (Ljava/lang/Class;Lnet/minecraft/src/AxisAlignedBB;)Ljava/util/List;
+MD: dd/k ()Ljava/util/List; net/minecraft/src/World/func_658_i ()Ljava/util/List;
+MD: dd/b (Ljava/lang/Class;)I net/minecraft/src/World/countEntities (Ljava/lang/Class;)I
+MD: dd/a (Ljava/util/List;)V net/minecraft/src/World/func_636_a (Ljava/util/List;)V
+MD: dd/b (Ljava/util/List;)V net/minecraft/src/World/func_632_b (Ljava/util/List;)V
+MD: dd/a (IIIIZ)Z net/minecraft/src/World/canBlockBePlacedAt (IIIIZ)Z
+MD: dd/a (Lmm;Lmm;F)Lbv; net/minecraft/src/World/getPathToEntity (Lnet/minecraft/src/Entity;Lnet/minecraft/src/Entity;F)Lnet/minecraft/src/PathEntity;
+MD: dd/a (Lmm;IIIF)Lbv; net/minecraft/src/World/getEntityPathToXYZ (Lnet/minecraft/src/Entity;IIIF)Lnet/minecraft/src/PathEntity;
+MD: dd/a (Lmm;D)Leh; net/minecraft/src/World/getClosestPlayerToEntity (Lnet/minecraft/src/Entity;D)Lnet/minecraft/src/EntityPlayer;
+MD: dd/a (DDDD)Leh; net/minecraft/src/World/getClosestPlayer (DDDD)Lnet/minecraft/src/EntityPlayer;
+MD: dd/a (IIIIII[B)V net/minecraft/src/World/func_693_a (IIIIII[B)V
+MD: dd/a (J)V net/minecraft/src/World/setWorldTime (J)V
+MD: dd/a (Leh;III)Z net/minecraft/src/World/func_6466_a (Lnet/minecraft/src/EntityPlayer;III)Z
+MD: dd/a (Lmm;B)V net/minecraft/src/World/func_9425_a (Lnet/minecraft/src/Entity;B)V
+MD: n/a ()V net/minecraft/src/RenderHelper/disableStandardItemLighting ()V
+MD: n/b ()V net/minecraft/src/RenderHelper/enableStandardItemLighting ()V

@@ -1,0 +1,4 @@
+searge,name,side,desc
+func_20009_a,getItemName,2,"Returns the item name key (b1.0_01)."
+func_20162_a,getInstance,2,"StringTranslate singleton (b1.0_01)."
+func_20161_b,translateNamedKey,2,"Localizes a name key, appending .name (b1.0_01)."

@@ -1,0 +1,32 @@
+// buildSrc — helper code that's compiled and available on every subproject's
+// buildscript classpath. Houses the MCP 6.2 SRG remap pipeline used by the
+// mc-1.2.5 module to (a) deobfuscate vanilla Minecraft 1.2.5 client.jar into a
+// compileOnly classpath jar with `net.minecraft.src.Foo` names, and (b)
+// reobfuscate our compiled mod classes back to default-package obfuscated
+// names (`aaw`, `aan`, ...) so they link against the runtime Forge 1.2.5
+// jarmod that ships MC at obfuscated names.
+//
+// The same logic could power similar pipelines for 1.4.7 / 1.5.2 if those
+// versions ever stop using unimined, but for now only mc-1.2.5 consumes it.
+
+plugins {
+    id 'java'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // ASM 9 — handles V49–V52 bytecode (the entirety of MC 1.2.5's class
+    // files plus FML's bundled libraries) and provides ClassRemapper, which
+    // is the workhorse of the SRG pipeline below.
+    implementation 'org.ow2.asm:asm:9.7'
+    implementation 'org.ow2.asm:asm-commons:9.7'
+    implementation 'org.ow2.asm:asm-tree:9.7'
+}

@@ -1,0 +1,86 @@
+// JEI backport for Minecraft Beta 1.0_01. Same pipeline as the sibling project's
+// mc-b1.0.1 module: deobfMcJar -> compileJava -> reobfMain -> reobfJar.
+// conf/ holds mappings bootstrapped from MCPHackers b1.1_01; stubs/ mirrors
+// Risugami's ModLoader BaseMod, which lives in the default package inside
+// minecraft.jar.
+
+import jeibuild.RemapJarTask
+import jeibuild.RemapClassDirTask
+
+plugins {
+    id 'java'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+sourceSets {
+    stubs {
+        java {
+            srcDirs = ['stubs']
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+// Path to the user's vanilla MC b1.0_01 client jar; override via -PvanillaB101Jar=/path.
+def vanillaB101Jar = providers.gradleProperty('vanillaB101Jar')
+        .orElse(System.getProperty('user.home') + '/versions/b1.0_01.jar')
+        .get()
+
+def mcpSrg = layout.projectDirectory.file('conf/client.srg')
+def mcpFieldsCsv = layout.projectDirectory.file('conf/fields.csv')
+def mcpMethodsCsv = layout.projectDirectory.file('conf/methods.csv')
+
+def deobfMcJarTask = tasks.register('deobfMcJar', RemapJarTask) {
+    inputJar.set(file(vanillaB101Jar))
+    srgFile.set(mcpSrg)
+    fieldsCsv.set(mcpFieldsCsv)
+    methodsCsv.set(mcpMethodsCsv)
+    reverse.set(false)
+    outputJar.set(layout.buildDirectory.file('deobf/minecraft-b1.0.1-mcp.jar'))
+}
+
+dependencies {
+    compileOnly sourceSets.stubs.output
+    compileOnly files(deobfMcJarTask.flatMap { it.outputJar })
+    stubsCompileOnly files(deobfMcJarTask.flatMap { it.outputJar })
+    // LWJGL 2 for Keyboard/Mouse polling and GL constants; beta MC supplies
+    // lwjgl at runtime, constants are ABI-stable across 2.x.
+    compileOnly 'org.lwjgl.lwjgl:lwjgl:2.9.3'
+    compileOnly 'org.lwjgl.lwjgl:lwjgl_util:2.9.3'
+}
+
+compileJava.dependsOn(compileStubsJava)
+compileJava.dependsOn(deobfMcJarTask)
+compileStubsJava.dependsOn(deobfMcJarTask)
+
+def reobfMainTask = tasks.register('reobfMain', RemapClassDirTask) {
+    dependsOn tasks.named('compileJava')
+    dependsOn deobfMcJarTask
+    inputDir.set(sourceSets.main.java.classesDirectory)
+    srgFile.set(mcpSrg)
+    fieldsCsv.set(mcpFieldsCsv)
+    methodsCsv.set(mcpMethodsCsv)
+    hierarchyJar.set(deobfMcJarTask.flatMap { it.outputJar })
+    reverse.set(true)
+    outputDir.set(layout.buildDirectory.dir('reobf/main'))
+}
+
+def reobfJarTask = tasks.register('reobfJar', Jar) {
+    dependsOn reobfMainTask
+    archiveBaseName.set('jei-b101')
+    archiveVersion.set(project.version.toString())
+    destinationDirectory.set(layout.buildDirectory.dir('libs'))
+    from(reobfMainTask.flatMap { it.outputDir })
+    from(tasks.named('processResources'))
+    exclude 'BaseMod.class'
+}
+
+tasks.named('jar') { enabled = false }
+tasks.named('assemble') { dependsOn reobfJarTask }
