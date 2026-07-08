@@ -5,6 +5,8 @@ overlay with search, recipe viewing, cheat mode, and bookmarks. Uses JEI 26.2
 as the UX reference; the code is written from scratch against MCP-style
 mappings bootstrapped from MCPHackers b1.1_01 data.
 
+![The JEI overlay on the inventory screen: item grid filtered by the search box, with the cheat-mode wrench button enabled](doc/screenshot.png)
+
 ## Building
 
 1. Place the vanilla b1.0_01 client jar at `~/versions/b1.0_01.jar`
