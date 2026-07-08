@@ -1,5 +1,6 @@
 package jei;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.src.CraftingInventoryCB;
 import net.minecraft.src.GuiContainer;
 import net.minecraft.src.ItemStack;
@@ -200,7 +201,22 @@ public final class ItemListOverlay {
     }
 
     void handleGridClick(ItemStack item, int button) {
-        // Implemented in Tasks 10/11.
+        // Cheat-mode give is layered in by Task 11 (left-click only).
+        showRecipes(item, button == 1);
+    }
+
+    private void showRecipes(ItemStack item, boolean uses) {
+        Minecraft mc = McRef.get();
+        java.util.List<JeiRecipe> found = uses
+                ? RecipeRegistry.usesOf(item.itemID)
+                : RecipeRegistry.recipesFor(item.itemID);
+        if (found.isEmpty()) {
+            mc.ingameGUI.addChatMessage("[JEI] No " + (uses ? "uses" : "recipes")
+                    + " for " + ItemRegistry.displayName(item));
+            return;
+        }
+        JeiRecipeGui.open((net.minecraft.src.GuiScreen) mc.currentScreen, found,
+                (uses ? "Uses: " : "Recipes: ") + ItemRegistry.displayName(item));
     }
 
     public boolean keyTyped(GuiContainer screen, int xSize, int ySize, char c, int key) {
@@ -212,8 +228,21 @@ public final class ItemListOverlay {
             visible = !visible;
             return true;
         }
-        // R/U/A handled in Tasks 10/12.
+        if (key == cfg.keyRecipes || key == cfg.keyUses) {
+            ItemStack hovered = hoveredAt(screen, xSize, ySize);
+            if (hovered != null) {
+                showRecipes(hovered, key == cfg.keyUses);
+                return true;
+            }
+        }
         return false;
+    }
+
+    private ItemStack hoveredAt(GuiContainer screen, int xSize, int ySize) {
+        Minecraft mc = McRef.get();
+        int mx = org.lwjgl.input.Mouse.getX() * screen.width / mc.displayWidth;
+        int my = screen.height - org.lwjgl.input.Mouse.getY() * screen.height / mc.displayHeight - 1;
+        return hoveredItem(screen, xSize, ySize, mx, my);
     }
 
     boolean searchKey(char c, int key) {
