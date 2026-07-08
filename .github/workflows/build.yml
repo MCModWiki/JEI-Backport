@@ -1,0 +1,60 @@
+name: build
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # The vanilla Beta 1.0_01 client jar is Mojang's and cannot be committed;
+      # fetch it from Mojang's own CDN (URL + sha1 from the official version
+      # manifest, piston-meta package b1.0_01) and verify before building.
+      - name: Fetch vanilla b1.0_01 client jar
+        run: |
+          mkdir -p "$HOME/versions"
+          curl -fsSL -o "$HOME/versions/b1.0_01.jar" \
+            https://launcher.mojang.com/v1/objects/4caf69885b64132e42d3ce49996dbdb1691d7111/client.jar
+          echo "4caf69885b64132e42d3ce49996dbdb1691d7111  $HOME/versions/b1.0_01.jar" | sha1sum -c -
+
+      - name: Determine version
+        id: version
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "version=${GITHUB_REF#refs/tags/v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=$(grep -oP '(?<=^version=).*' gradle.properties)-SNAPSHOT" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: ./gradlew reobfJar -Pversion="$VERSION"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jei-b101-${{ steps.version.outputs.version }}
+          path: build/libs/jei-b101-*.jar
+          if-no-files-found: error
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/libs/jei-b101-*.jar
+          generate_release_notes: true
