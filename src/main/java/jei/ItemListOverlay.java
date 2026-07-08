@@ -63,6 +63,11 @@ public final class ItemListOverlay {
         return mx >= (screen.width + xSize) / 2;
     }
 
+    private int bookmarkCols(GuiContainer screen, int xSize) {
+        int stripWidth = (screen.width - xSize) / 2 - 2 * MARGIN;
+        return Math.max(0, stripWidth / CELL);
+    }
+
     // ---- draw --------------------------------------------------------
 
     public void draw(GuiContainer screen, int xSize, int ySize, int mouseX, int mouseY) {
@@ -94,12 +99,26 @@ public final class ItemListOverlay {
             JeiItemRender.drawItem(items.get(start + i), x + 1, y + 1);
         }
 
+        drawBookmarks(screen, xSize);
+
         drawSearchBox(screen, xSize); // Task 6 fills this in
 
         // Tooltip last, on top of everything.
         ItemStack hovered = hoveredItem(screen, xSize, ySize, mouseX, mouseY);
         if (hovered != null) {
             JeiItemRender.drawTooltip(ItemRegistry.displayName(hovered), mouseX, mouseY, screen.width);
+        }
+    }
+
+    private void drawBookmarks(GuiContainer screen, int xSize) {
+        int nCols = bookmarkCols(screen, xSize);
+        if (nCols == 0) return;
+        java.util.List<ItemStack> marks = Bookmarks.stacks();
+        for (int i = 0; i < marks.size(); i++) {
+            int x = MARGIN + (i % nCols) * CELL;
+            int y = MARGIN + (i / nCols) * CELL;
+            if (y + CELL > screen.height - MARGIN) break;
+            JeiItemRender.drawItem(marks.get(i), x + 1, y + 1);
         }
     }
 
@@ -156,10 +175,24 @@ public final class ItemListOverlay {
         return null;
     }
 
+    /** Bookmark-strip item under the mouse, else null. */
+    public ItemStack bookmarkItemAt(GuiContainer screen, int xSize, int mx, int my) {
+        if (!visible) return null;
+        int nCols = bookmarkCols(screen, xSize);
+        if (nCols == 0 || mx < MARGIN || my < MARGIN) return null;
+        int col = (mx - MARGIN) / CELL;
+        int row = (my - MARGIN) / CELL;
+        if (col >= nCols) return null;
+        java.util.List<ItemStack> marks = Bookmarks.stacks();
+        int idx = row * nCols + col;
+        return idx < marks.size() ? marks.get(idx) : null;
+    }
+
     public ItemStack hoveredItem(GuiContainer screen, int xSize, int ySize, int mx, int my) {
         ItemStack fromGrid = gridItemAt(screen, xSize, mx, my);
         if (fromGrid != null) return fromGrid;
-        // Bookmark strip lookup added in Task 12.
+        ItemStack fromMarks = bookmarkItemAt(screen, xSize, mx, my);
+        if (fromMarks != null) return fromMarks;
         return slotItemAt(screen, xSize, ySize, mx, my);
     }
 
@@ -168,6 +201,16 @@ public final class ItemListOverlay {
     public boolean mouseClicked(GuiContainer screen, int xSize, int ySize, int mx, int my, int button) {
         if (!visible) return false;
         if (searchFocused && !inOverlayRegion(screen, xSize, mx, my)) searchFocused = false;
+
+        ItemStack marked = bookmarkItemAt(screen, xSize, mx, my);
+        if (marked != null) {
+            handleGridClick(marked, button);
+            return true;
+        }
+        // Consume clicks anywhere left of the container window too, so the
+        // strip region can't trigger vanilla's held-item drop.
+        if (mx < (screen.width - xSize) / 2) return true;
+
         if (!inOverlayRegion(screen, xSize, mx, my)) return false;
 
         // Page arrows (whole header row halves for easy clicking).
@@ -250,6 +293,13 @@ public final class ItemListOverlay {
             ItemStack hovered = hoveredAt(screen, xSize, ySize);
             if (hovered != null) {
                 showRecipes(hovered, key == cfg.keyUses);
+                return true;
+            }
+        }
+        if (key == cfg.keyBookmark) {
+            ItemStack hovered = hoveredAt(screen, xSize, ySize);
+            if (hovered != null) {
+                Bookmarks.toggle(hovered);
                 return true;
             }
         }
