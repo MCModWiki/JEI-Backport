@@ -201,8 +201,26 @@ public final class ItemListOverlay {
     }
 
     void handleGridClick(ItemStack item, int button) {
-        // Cheat-mode give is layered in by Task 11 (left-click only).
+        if (button == 0 && JeiConfig.get().cheatMode) {
+            giveItem(item);
+            return;
+        }
         showRecipes(item, button == 1);
+    }
+
+    private void giveItem(ItemStack item) {
+        Minecraft mc = McRef.get();
+        if (mc.thePlayer instanceof net.minecraft.src.EntityClientPlayerMP) {
+            mc.ingameGUI.addChatMessage("[JEI] cheat mode: singleplayer only");
+            return;
+        }
+        boolean fullStack = org.lwjgl.input.Keyboard.isKeyDown(42)
+                || org.lwjgl.input.Keyboard.isKeyDown(54); // L/R shift
+        int size = fullStack ? item.getMaxStackSize() : 1;
+        ItemStack give = new ItemStack(item.itemID, size, item.itemDamage);
+        if (!mc.thePlayer.inventory.addItemStackToInventory(give)) {
+            mc.ingameGUI.addChatMessage("[JEI] inventory full");
+        }
     }
 
     private void showRecipes(ItemStack item, boolean uses) {
