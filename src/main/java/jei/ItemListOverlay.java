@@ -122,6 +122,17 @@ public final class ItemListOverlay {
         } else if (overConfigButton(screen, xSize, mouseX, mouseY)) {
             JeiItemRender.drawTooltip("Cheat mode: " + (JeiConfig.get().cheatMode ? "ON" : "OFF")
                     + " (click to toggle)", mouseX, mouseY, screen.width);
+        } else {
+            // Vanilla drew the hovered slot's tooltip during super.drawScreen,
+            // i.e. underneath the grid items just painted. Re-draw an
+            // identical tooltip (vanilla's +12/-12 offset and style, same
+            // cursor-must-be-empty rule) so it shows on top of the overlay.
+            ItemStack slotStack = slotItemAt(screen, xSize, ySize, mouseX, mouseY);
+            if (slotStack != null
+                    && McRef.get().thePlayer.inventory.func_20075_i() == null) {
+                JeiItemRender.drawTooltipAt(ItemRegistry.displayName(slotStack),
+                        mouseX + 12, mouseY - 12);
+            }
         }
     }
 

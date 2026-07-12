@@ -60,6 +60,25 @@ public final class JeiItemRender {
         GL11.glDisable(GL11.GL_BLEND);
     }
 
+    /**
+     * Pixel-identical replica of vanilla GuiContainer's slot tooltip (flat
+     * 0xC0000000 box, white shadowed text, caller supplies vanilla's exact
+     * mouse offset). Used to re-draw a slot tooltip on top of the overlay:
+     * vanilla draws its own during super.drawScreen with lighting/depth off
+     * and no z raise, so the overlay's grid items would otherwise paint over
+     * it. Drawn at the same position it covers the original exactly.
+     */
+    public static void drawTooltipAt(String text, int x, int y) {
+        if (text == null || text.isEmpty()) return;
+        Minecraft mc = McRef.get();
+        int w = mc.fontRenderer.getStringWidth(text);
+        GL11.glDisable(GL11.GL_LIGHTING);
+        GL11.glDisable(GL11.GL_DEPTH_TEST);
+        fill(x - 3, y - 3, x + w + 3, y + 11, 0xC0000000);
+        mc.fontRenderer.drawStringWithShadow(text, x, y, -1);
+        GL11.glEnable(GL11.GL_DEPTH_TEST);
+    }
+
     /** One-line tooltip near the cursor, clamped to the screen width. */
     public static void drawTooltip(String text, int mouseX, int mouseY, int screenWidth) {
         if (text == null || text.isEmpty()) return;

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-07-12
+
+- Fixed drawing of item browser to not overlay container tooltips
+
 ## 0.1.0 — 2026-07-08
 
 Initial release: a backport of JEI (Just Enough Items) to Minecraft
